@@ -3,15 +3,15 @@
  * ==========================================================
  * Single Source of Truth for all Live Pets and Pet Shop Products.
  * 
- * APPROVED LIVE PETS (75):
+ * APPROVED LIVE PETS (86):
  * - Dogs & Puppies (12 Breeds)
  * - Cats & Kittens (4 Breeds)
- * - Pet & Songbirds (15 Species)
+ * - Pet & Songbirds (20 Species & Colour Morphs)
  * - Hamsters & Small Pets (2 Species: Guinea Pig, Hamster)
- * - Aquarium Fish (41 Freshwater & Exotic Species)
+ * - Aquarium Fish & Shrimp (47 Freshwater, Exotic & Shrimp Varieties)
  * - Rabbits (1: Companion Rabbit with Baby, Adult, Young Pair variants)
  * 
- * APPROVED PET SHOP PRODUCTS (133):
+ * APPROVED PET SHOP PRODUCTS (165):
  * - Fish Food (31 Products with exact MRP & SP)
  * - Aquarium Accessories: Stones & Pebbles (11 Varieties)
  * - Indian Fish Tanks (9 Tanks with Tank Top)
@@ -1074,6 +1074,209 @@
         "https://res.cloudinary.com/vwvbtkfe/image/upload/v1795462309/ef6ae80a-9a65-4a47-b70d-38aa4db609d6.png"
       ]
     },
+    "green-yellow-sun-conure": {
+        "id": "green-yellow-sun-conure",
+        "category": "birds",
+        "categoryName": "Pet & Songbirds",
+        "name": "Green / Yellow Sun Conure",
+        "breed": "Sun Conure Colour Morph (Aratinga solstitialis)",
+        "unit": "Variant Dependent",
+        "badge": "Exotic Conure",
+        "price": 4500,
+        "reservationDeposit": 1000,
+        "availability": "Available for Reservation • In-Store Handover",
+        "age": "Hand-feeding Chicks / Breeding Pair",
+        "variants": [
+          {
+            "id": "breeding-pair",
+            "name": "Breeding Pair",
+            "price": 7500
+          },
+          {
+            "id": "hand-feeding-chicks",
+            "name": "Hand-feeding Chicks",
+            "price": 4500,
+            "default": true
+          }
+        ],
+        "healthInfo": "Vet health inspected, closed banded, thriving on hand-feeding formula / aviary seeds",
+        "tagline": "Radiant green and yellow plumage with playful personality, high intelligence, and cuddly affection.",
+        "description": "The Green / Yellow Sun Conure is a gorgeous colour variation of the beloved South American conure. Renowned for vibrant plumage, friendly disposition, and interactive companion bonding.",
+        "characteristics": {
+          "temperament": "Playful, Affectionate, Interactive",
+          "lifespan": "20–30 Years",
+          "diet": "Pellets, seed mix, hand-feeding formula (chicks), fresh fruits",
+          "housing": "Spacious flight cage with perches and foraging toys"
+        },
+        "gallery": [
+          "https://res.cloudinary.com/vwvbtkfe/image/upload/v1795460952/e9c7eca1-4ce8-436f-8f26-4089b7fa5405.png"
+        ]
+      },
+    "cockatoo": {
+        "id": "cockatoo",
+        "category": "birds",
+        "categoryName": "Pet & Songbirds",
+        "name": "Cockatoo",
+        "breed": "Cockatoo (Cacatuidae)",
+        "unit": "Single",
+        "badge": "Majestic Companion",
+        "price": 250000,
+        "reservationDeposit": 25000,
+        "availability": "Available for Reservation • In-Store Handover",
+        "age": "Baby",
+        "variants": [
+          {
+            "id": "baby",
+            "name": "Baby",
+            "price": 250000,
+            "default": true
+          }
+        ],
+        "healthInfo": "Closed banded, DNA sexed certificate, comprehensive avian health clearance",
+        "tagline": "Remarkable companion parrot known for dramatic crest feathers, profound intelligence, and deep devotion.",
+        "description": "Cockatoos are among the most magnificent parrots in the world, celebrated for their expressive movable crest, high social intelligence, and deeply affectionate nature.",
+        "characteristics": {
+          "temperament": "Affectionate, Intelligent, Social",
+          "lifespan": "40–60+ Years",
+          "diet": "Nutrient-balanced parrot pellets, nuts, seeds, fresh produce",
+          "housing": "Extra-large heavy-gauge parrot aviary with enrichment toys"
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
+    "macaw": {
+        "id": "macaw",
+        "category": "birds",
+        "categoryName": "Pet & Songbirds",
+        "name": "Macaw",
+        "breed": "Macaw (Ara sp.)",
+        "unit": "Single",
+        "badge": "Showstopper Giant",
+        "price": 150000,
+        "reservationDeposit": 15000,
+        "availability": "Available for Reservation • In-Store Handover",
+        "age": "Baby",
+        "variants": [
+          {
+            "id": "baby",
+            "name": "Baby",
+            "price": 150000,
+            "default": true
+          }
+        ],
+        "healthInfo": "Avian vet checked, DNA certified, hand-tamed and well socialized",
+        "tagline": "Breathtaking rainbow plumage and extraordinary intellect — the undisputed royalty of the parrot world.",
+        "description": "Macaws are iconic neotropical parrots featuring vibrant plumage, impressive wingspans, and engaging playful personalities. Hand-raised babies form indelible lifelong bonds with their human companions.",
+        "characteristics": {
+          "temperament": "Outgoing, Intelligent, Playful",
+          "lifespan": "50–70+ Years",
+          "diet": "Large parrot pellets, macadamia/walnuts, wholesome fresh fruits",
+          "housing": "Extra-large walk-in aviary or massive heavy-duty cage"
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
+    "galah-cockatoo": {
+        "id": "galah-cockatoo",
+        "category": "birds",
+        "categoryName": "Pet & Songbirds",
+        "name": "Galah Cockatoo",
+        "breed": "Rose-breasted Cockatoo (Eolophus roseicapilla)",
+        "unit": "Single",
+        "badge": "Rose-Breasted Wonder",
+        "price": 120000,
+        "reservationDeposit": 12000,
+        "availability": "Available for Reservation • In-Store Handover",
+        "age": "Baby",
+        "variants": [
+          {
+            "id": "baby",
+            "name": "Baby",
+            "price": 120000,
+            "default": true
+          }
+        ],
+        "healthInfo": "Closed banded, vet checked, DNA sexed, hand-raised and docile",
+        "tagline": "Distinctive rose-pink chest with silver-grey wings; charming, playful, and affectionate acrobat.",
+        "description": "Also known as the Rose-breasted Cockatoo, the Galah is beloved worldwide for its striking pink-and-grey plumage, affectionate personality, and comical acrobatic antics.",
+        "characteristics": {
+          "temperament": "Playful, Affectionate, Comical",
+          "lifespan": "40–50 Years",
+          "diet": "Low-fat parrot pellets, seeds, sprouted grains, fresh greens",
+          "housing": "Spacious flight cage with plenty of chewing toys"
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
+    "eclectus-parrot": {
+        "id": "eclectus-parrot",
+        "category": "birds",
+        "categoryName": "Pet & Songbirds",
+        "name": "Eclectus Parrot",
+        "breed": "Eclectus Parrot (Eclectus roratus)",
+        "unit": "Single",
+        "badge": "Brilliant Dimorphism",
+        "price": 75000,
+        "reservationDeposit": 10000,
+        "availability": "Available for Reservation • In-Store Handover",
+        "age": "Young / Adult",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "price": 75000,
+            "default": true
+          }
+        ],
+        "healthInfo": "Full health inspection, closed banded, specialized fiber-rich nutrition regimen",
+        "tagline": "Spectacular emerald green (male) or vivid crimson and royal blue (female) feathers with calm intelligence.",
+        "description": "The Eclectus Parrot is renowned for its extreme sexual dimorphism and tranquil, thoughtful personality. They possess silky plumage and an inquisitive, gentle nature.",
+        "characteristics": {
+          "temperament": "Calm, Gentle, Inquisitive",
+          "lifespan": "30–40 Years",
+          "diet": "Fresh fruits, vegetables, sprouted legumes, specialized soft diet",
+          "housing": "Large parrot cage with natural branches and perches"
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
+    "african-grey-parrot": {
+        "id": "african-grey-parrot",
+        "category": "birds",
+        "categoryName": "Pet & Songbirds",
+        "name": "African Grey Parrot",
+        "breed": "Congo African Grey (Psittacus erithacus)",
+        "unit": "Single",
+        "badge": "Genius Talker",
+        "price": 75000,
+        "reservationDeposit": 10000,
+        "availability": "Available for Reservation • In-Store Handover",
+        "age": "Young / Adult",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "price": 75000,
+            "default": true
+          }
+        ],
+        "healthInfo": "Closed banded, DNA health tested, calcium-balanced aviary diet",
+        "tagline": "World-famous for legendary cognitive intelligence, problem-solving skills, and unmatched vocal mimicry.",
+        "description": "The African Grey is celebrated as the intellectual giant of the bird world. With shimmering silver-grey plumage and a brilliant scarlet tail, they form profound communicative bonds with their families.",
+        "characteristics": {
+          "temperament": "Highly Intelligent, Sensitive, Loyal",
+          "lifespan": "40–60 Years",
+          "diet": "Calcium-rich parrot pellets, nuts, seeds, fresh vegetables",
+          "housing": "Substantial wire cage with puzzle and foraging toys"
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
     "guinea-pig": {
       "id": "guinea-pig",
       "category": "small-pets",
@@ -2173,6 +2376,156 @@
         "https://res.cloudinary.com/vwvbtkfe/image/upload/v1795469943/712f3d8b-b4f1-450c-9433-2f9646aa2d5d.png"
       ]
     },
+    "black-shrimp": {
+        "id": "black-shrimp",
+        "category": "aquarium-fish",
+        "categoryName": "Aquarium Fish",
+        "name": "Black Shrimp",
+        "breed": "Freshwater Dwarf Shrimp (Neocaridina davidi var. Black)",
+        "unit": "Per Piece",
+        "badge": "Aquarium Shrimp",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "availability": "In Stock at Store • Direct Pickup",
+        "healthInfo": "Active peaceful bottom scavenger, intact antennae and limbs, quarantine verified",
+        "tagline": "Striking dark velvet black freshwater dwarf shrimp that keeps planted aquariums clean and algae-free.",
+        "description": "Black Shrimp are peaceful freshwater ornamental crustaceans prized for their glossy deep black coloration. They are industrious cleaners that graze tirelessly on algae and biofilm in planted tanks.",
+        "characteristics": {
+          "temperament": "Peaceful Scavenger",
+          "tankSize": "10+ Litres (Planted)",
+          "waterTemp": "20–26°C",
+          "diet": "Biofilm, sinking shrimp pellets, blanched vegetables, spirulina"
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
+    "yellow-shrimp": {
+        "id": "yellow-shrimp",
+        "category": "aquarium-fish",
+        "categoryName": "Aquarium Fish",
+        "name": "Yellow Shrimp",
+        "breed": "Freshwater Dwarf Shrimp (Neocaridina davidi var. Yellow)",
+        "unit": "Per Piece",
+        "badge": "Aquarium Shrimp",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "availability": "In Stock at Store • Direct Pickup",
+        "healthInfo": "Active peaceful bottom scavenger, intact antennae and limbs, quarantine verified",
+        "tagline": "Luminous neon-yellow freshwater shrimp adding bright contrast and tireless cleaning to planted aquascapes.",
+        "description": "Yellow Shrimp feature vivid translucent-to-solid lemon-yellow pigmentation. Completely peaceful and safe with small community fish, they thrive in planted aquariums with ample moss and biofilm.",
+        "characteristics": {
+          "temperament": "Peaceful Scavenger",
+          "tankSize": "10+ Litres (Planted)",
+          "waterTemp": "20–26°C",
+          "diet": "Biofilm, micro pellets, shrimp cuisine, spirulina algae"
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
+    "cherry-shrimp": {
+        "id": "cherry-shrimp",
+        "category": "aquarium-fish",
+        "categoryName": "Aquarium Fish",
+        "name": "Cherry Shrimp",
+        "breed": "Red Cherry Shrimp (Neocaridina davidi)",
+        "unit": "Per Piece",
+        "badge": "Aquarium Shrimp",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "availability": "In Stock at Store • Direct Pickup",
+        "healthInfo": "Hardy, prolific, active grazer, healthy molting condition",
+        "tagline": "The classic favourite red cherry dwarf shrimp — hardy, colorful, and fantastic for planted nano tanks.",
+        "description": "Red Cherry Shrimp are the quintessential ornamental aquarium shrimp. Highly adaptable, peaceful, and visually captivating against green aquatic foliage, they are essential members of any clean-up crew.",
+        "characteristics": {
+          "temperament": "Peaceful Scavenger",
+          "tankSize": "10+ Litres (Planted)",
+          "waterTemp": "18–28°C",
+          "diet": "Algae, biofilm, crushed flakes, sinking shrimp wafers"
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
+    "red-shrimp": {
+        "id": "red-shrimp",
+        "category": "aquarium-fish",
+        "categoryName": "Aquarium Fish",
+        "name": "Red Shrimp",
+        "breed": "Freshwater Dwarf Shrimp (Neocaridina / Caridina Red)",
+        "unit": "Per Piece",
+        "badge": "Aquarium Shrimp",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "availability": "In Stock at Store • Direct Pickup",
+        "healthInfo": "Deep scarlet pigmentation, healthy molting history, quarantine verified",
+        "tagline": "Deep red grading with brilliant solid shell colouration for planted show aquariums.",
+        "description": "High-grade Red Shrimp showcase an intense opaque scarlet red coloration. Peaceful nano companions that spend their days grazing across substrate and plants.",
+        "characteristics": {
+          "temperament": "Peaceful Scavenger",
+          "tankSize": "10+ Litres (Planted)",
+          "waterTemp": "20–26°C",
+          "diet": "Algae wafers, shrimp pellets, biofilm, mineral supplements"
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
+    "orange-shrimp": {
+        "id": "orange-shrimp",
+        "category": "aquarium-fish",
+        "categoryName": "Aquarium Fish",
+        "name": "Orange Shrimp",
+        "breed": "Orange Sunkist Dwarf Shrimp (Neocaridina davidi var. Orange)",
+        "unit": "Per Piece",
+        "badge": "Aquarium Shrimp",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "availability": "In Stock at Store • Direct Pickup",
+        "healthInfo": "Vibrant orange exoskeleton, active grazing behavior, disease free",
+        "tagline": "Radiant tangerine-orange dwarf shrimp bringing warm colour and active scavenging to aquariums.",
+        "description": "Orange Shrimp (Orange Sunkist) bring a burst of warm citrus colour to freshwater tanks. Hardy, tranquil, and prolific cleaners that keep plants pristine.",
+        "characteristics": {
+          "temperament": "Peaceful Scavenger",
+          "tankSize": "10+ Litres (Planted)",
+          "waterTemp": "20–26°C",
+          "diet": "Biofilm, micro crustaceans, sinking algae wafers, plant detritus"
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
+    "white-shrimp": {
+        "id": "white-shrimp",
+        "category": "aquarium-fish",
+        "categoryName": "Aquarium Fish",
+        "name": "White Shrimp",
+        "breed": "Snowball / White Pearl Dwarf Shrimp (Neocaridina cf. zhangjiajiensis)",
+        "unit": "Per Piece",
+        "badge": "Aquarium Shrimp",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "availability": "In Stock at Store • Direct Pickup",
+        "healthInfo": "Pure snow-white translucent body, active foraging, quarantine cleared",
+        "tagline": "Pristine snowball-white ornamental shrimp providing glowing visual elegance in planted tanks.",
+        "description": "White Shrimp (Snowball Shrimp) are distinguished by their pristine translucent white shell and porcelain appearance. They are peaceful grazers that complement darker substrates and lush mosses.",
+        "characteristics": {
+          "temperament": "Peaceful Scavenger",
+          "tankSize": "10+ Litres (Planted)",
+          "waterTemp": "20–26°C",
+          "diet": "Biofilm, spirulina, specialized shrimp foods, organic detritus"
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
     "rabbit": {
       "id": "rabbit",
       "category": "rabbits",
@@ -6310,7 +6663,1032 @@
         }
       ],
       "variant": "6 Inch"
-    }
+    },
+    "petlife_hand_feeding_formula": {
+        "id": "petlife_hand_feeding_formula",
+        "name": "Petlife Hand-feeding Formula",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "birds",
+        "categoryName": "Bird Food",
+        "filterCategory": "bird-food",
+        "subcategory": "Specialized Bird Food",
+        "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Petlife premium hand-feeding baby bird formula enriched with probiotics, digestive enzymes, and essential fatty acids for optimal chick development.",
+        "variant": "Hand-feeding Formula",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Hand-feeding Formula",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Complete nutritional formula for rearing baby parrots, conures, and songbirds",
+          "Fortified with prebiotics and digestive enzymes for optimal crop health",
+          "Smooth consistency that mixes easily with warm water",
+          "Pricing: Enquire for Price • WhatsApp confirmation"
+        ]
+      },
+    "bird_food_seeds": {
+        "id": "bird_food_seeds",
+        "name": "Bird Food – Seeds",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "birds",
+        "categoryName": "Bird Food",
+        "filterCategory": "bird-food",
+        "subcategory": "Seeds",
+        "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Natural clean bird seed grains providing wholesome daily energy, carbohydrates, and essential minerals for pet and aviary birds.",
+        "variant": "Standard Pack",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Triple-cleaned natural seed grains for caged and aviary birds",
+          "Staple nutritional base for finches, budgies, and parakeets",
+          "Pricing: Enquire for Price • WhatsApp confirmation",
+          "Fresh store supply with zero dust or additives"
+        ]
+      },
+    "bird_food_sunflower_seeds": {
+        "id": "bird_food_sunflower_seeds",
+        "name": "Bird Food – Sunflower Seeds",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "birds",
+        "categoryName": "Bird Food",
+        "filterCategory": "bird-food",
+        "subcategory": "Seeds",
+        "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Selected plump striped sunflower seeds rich in healthy oils, protein, and dietary fats for medium to large parrots and conures.",
+        "variant": "Standard Pack",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "High-energy striped sunflower seeds rich in beneficial lipids",
+          "Ideal training treat and supplement for cockatiels, conures, and parrots",
+          "Pricing: Enquire for Price • WhatsApp confirmation",
+          "Selected large kernels with thin shells for easy cracking"
+        ]
+      },
+    "bird_food_foxtail_seeds": {
+        "id": "bird_food_foxtail_seeds",
+        "name": "Bird Food – Foxtail Seeds (Kangni / Millets)",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "birds",
+        "categoryName": "Bird Food",
+        "filterCategory": "bird-food",
+        "subcategory": "Seeds",
+        "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Clean golden foxtail millet seeds (Kangni) — the undisputed staple daily diet for budgerigars, finches, lovebirds, and cockatiels.",
+        "variant": "Standard Pack",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Golden foxtail millet (Kangni) grain for small and song birds",
+          "Easily digestible carbohydrates for active daily foraging",
+          "Pricing: Enquire for Price • WhatsApp confirmation",
+          "Promotes healthy feather condition and joyful singing"
+        ]
+      },
+    "bird_food_mixed_seeds": {
+        "id": "bird_food_mixed_seeds",
+        "name": "Bird Food – Mixed Seeds",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "birds",
+        "categoryName": "Bird Food",
+        "filterCategory": "bird-food",
+        "subcategory": "Seeds",
+        "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Multi-grain fortified bird seed blend combining yellow millets, red millets, canary seeds, and safflower for comprehensive avian nutrition.",
+        "variant": "Standard Pack",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Balanced blend of millets, canary grass seeds, and specialty grains",
+          "Nutritionally diversified for pet birds of all breeds",
+          "Pricing: Enquire for Price • WhatsApp confirmation",
+          "Promotes peak physical health, plumage vibrancy, and immunity"
+        ]
+      },
+    "drools_dog_food": {
+        "id": "drools_dog_food",
+        "name": "Drools Dog Food",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Food",
+        "filterCategory": "dog-food",
+        "subcategory": "Drools",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Drools veterinarian-approved balanced nutrition dry dog food formulated with real chicken, wholesome grains, and vital antioxidants for strong muscle and bone development.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Real chicken protein formula supporting lean muscle mass",
+          "Enriched with Omega-3 & 6 fatty acids for a lustrous coat",
+          "Pricing: Enquire for Price • Available in multiple pack sizes",
+          "Complete balanced daily diet for all dog breeds"
+        ]
+      },
+    "purepet_dog_food": {
+        "id": "purepet_dog_food",
+        "name": "Purepet Dog Food",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Food",
+        "filterCategory": "dog-food",
+        "subcategory": "Purepet",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Purepet complete daily nutrition dog food formulated with quality protein, prebiotics for easy digestion, and essential minerals for everyday vitality.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Economical high-palatability daily nutrition for dogs",
+          "Contains prebiotics and probiotics for optimal intestinal health",
+          "Pricing: Enquire for Price • Available in multiple pack sizes",
+          "Fortified with essential vitamins and calcium for strong teeth"
+        ]
+      },
+    "pedigree_dog_food": {
+        "id": "pedigree_dog_food",
+        "name": "Pedigree Dog Food",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Food",
+        "filterCategory": "dog-food",
+        "subcategory": "Pedigree",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Pedigree 100% complete and balanced canine nutrition formulated with 37 essential nutrients, zinc, and vitamin E to build strong immunity and healthy digestion.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Proven 5 Signs of Good Health from Pedigree nutrition",
+          "Special kibble design promotes dental hygiene and cleans teeth",
+          "Pricing: Enquire for Price • Available in puppy & adult sizes",
+          "Trusted canine food brand worldwide"
+        ]
+      },
+    "drools_cat_food": {
+        "id": "drools_cat_food",
+        "name": "Drools Cat Food",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "cats",
+        "categoryName": "Cat Food",
+        "filterCategory": "cat-food",
+        "subcategory": "Drools",
+        "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Drools premium cat food enriched with ocean fish, taurine for healthy vision and heart, and natural fiber blends to prevent hairball formation.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Contains organic minerals and taurine for sharp feline eyesight",
+          "Formulated with natural prebiotics for urinary tract health",
+          "Pricing: Enquire for Price • Available in kitten & adult formulas",
+          "Irresistible ocean fish flavour loved by picky cats"
+        ]
+      },
+    "whiskas_cat_food": {
+        "id": "whiskas_cat_food",
+        "name": "Whiskas Cat Food",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "cats",
+        "categoryName": "Cat Food",
+        "filterCategory": "cat-food",
+        "subcategory": "Whiskas",
+        "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Whiskas delicious complete feline nutrition with crunchy pockets stuffed with real poultry or fish centers for active, curious, and playful cats.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Signature crunchy kibble with soft delectable meat center pockets",
+          "Enriched with zinc, omega-6, and vitamin A for shiny feline coat",
+          "Pricing: Enquire for Price • Available in wet pouches and dry food",
+          "Original brand-certified Whiskas nutrition"
+        ]
+      },
+    "me_o_cat_food": {
+        "id": "me_o_cat_food",
+        "name": "Me-O Cat Food",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "cats",
+        "categoryName": "Cat Food",
+        "filterCategory": "cat-food",
+        "subcategory": "Me-O",
+        "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Me-O highly nutritious cat food featuring low sodium formula to protect kidney health, fortified with vitamin C and calcium for strong feline bone structure.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Low-sodium formula specifically designed to lower risk of kidney disease",
+          "Fortified with taurine, vitamin C, and omega fatty acids",
+          "Pricing: Enquire for Price • Available in seafood, tuna, and salmon flavours",
+          "High palatability for adult cats and growing kittens"
+        ]
+      },
+    "dog_collar_belt": {
+        "id": "dog_collar_belt",
+        "name": "Dog Collar Belt",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Collars & Leashes",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Durable, adjustable nylon and padded leather dog collar belt with heavy-duty metal buckle and D-ring for safe walking and ID tag attachment.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Adjustable",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Heavy-duty rust-resistant buckle and welded alloy D-ring",
+          "Soft padded inner lining prevents neck friction and chafing",
+          "Pricing: Enquire for Price • Available in small, medium, and large sizes",
+          "Available in multiple vibrant colors and designs"
+        ]
+      },
+    "dog_leash_belt": {
+        "id": "dog_leash_belt",
+        "name": "Dog Leash Belt",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Collars & Leashes",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "High-tensile dog walking leash belt equipped with a 360-degree swivel clip and comfortable foam-padded handle for secure daily walks.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Length",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Reinforced multi-ply braided nylon for strong pull resistance",
+          "Anti-tangle 360-degree zinc alloy swivel hook",
+          "Pricing: Enquire for Price • Available in standard & training lengths",
+          "Ergonomic padded loop handle for wrist comfort"
+        ]
+      },
+    "dog_body_belt_harness": {
+        "id": "dog_body_belt_harness",
+        "name": "Dog Body Belt / Harness",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Collars & Leashes",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Ergonomic no-pull dog body belt harness engineered to distribute pulling pressure evenly across chest and shoulders, preventing tracheal strain.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Adjustable Harness",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Breathable air-mesh padding keeps dogs cool during long walks",
+          "Dual attachment points (front chest clip and back walking ring)",
+          "Pricing: Enquire for Price • Sizes from Puppy to Large Guardian breeds",
+          "Reflective safety stitching for night-time visibility"
+        ]
+      },
+    "dog_chain_belt": {
+        "id": "dog_chain_belt",
+        "name": "Dog Chain Belt",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Collars & Leashes",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Chrome-plated high-tensile steel dog chain belt and tie-out cable designed for outdoor tethering and robust control.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Heavy Chain",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Rust-resistant chrome electroplated steel links",
+          "Chew-proof construction ideal for heavy-chewing dogs",
+          "Pricing: Enquire for Price • Various chain link gauges available",
+          "Fitted with smooth spring-loaded swivel trigger snap"
+        ]
+      },
+    "dog_choke_chain": {
+        "id": "dog_choke_chain",
+        "name": "Dog Choke Chain",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Collars & Leashes",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Professional training slip choke chain with polished rounded steel links that glide effortlessly for obedience training and behavioural correction.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Training Chain",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Smooth rounded links prevent fur pinching and coat breakage",
+          "Essential obedience training aid for leash manners",
+          "Pricing: Enquire for Price • Multiple link lengths available",
+          "High tensile strength chrome-plated alloy"
+        ]
+      },
+    "dog_biscuits": {
+        "id": "dog_biscuits",
+        "name": "Dog Biscuits",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Treats & Chews",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Crunchy bone-shaped oven-baked dog biscuits packed with natural calcium, real poultry flavors, and dietary fiber for reward training and tartar control.",
+        "variant": "Standard Pack",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Oven-baked crunchy texture helps scrape away plaque and tartar",
+          "Enriched with calcium and phosphorus for strong teeth and bones",
+          "Pricing: Enquire for Price • Available in chicken, milk, and lamb flavours",
+          "Perfect high-value reward for training commands"
+        ]
+      },
+    "dog_bone": {
+        "id": "dog_bone",
+        "name": "Dog Bone (Chew Bone)",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Treats & Chews",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Long-lasting natural pressed rawhide and calcium chew bone designed to satisfy your dog's instinctive chewing urges while promoting healthy gums.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Size",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Long-lasting chew treat keeps dogs occupied and mentally stimulated",
+          "Cleans gums and exercises jaw muscles naturally",
+          "Pricing: Enquire for Price • Sizes from 3-inch to 10-inch available",
+          "Prevents destructive household chewing behaviour"
+        ]
+      },
+    "dog_shampoo_himalaya_royal_king": {
+        "id": "dog_shampoo_himalaya_royal_king",
+        "name": "Dog Shampoo – Himalaya / Royal King",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Grooming & Hygiene",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Veterinary herbal and conditioning dog shampoo featuring Himalaya Erina-EP / Royal King formulas for anti-tick, anti-flea, conditioning, and odor control.",
+        "variant": "Standard Bottle",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Bottle",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Choice of authentic Himalaya herbal formula or Royal King conditioning coat wash",
+          "Effective natural tick and flea repellent properties",
+          "Pricing: Enquire for Price • Gentle pH-balanced canine formula",
+          "Leaves coat glossy, deodorized, and soft to touch"
+        ]
+      },
+    "dog_comb": {
+        "id": "dog_comb",
+        "name": "Dog Comb",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Grooming & Hygiene",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Stainless steel dual-spaced dematting and flea dog comb with rounded smooth teeth to glide gently through undercoats without scratching sensitive skin.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Steel Comb",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Dual spacing (coarse and fine teeth) for comprehensive detangling",
+          "Rounded pin ends prevent skin irritation and stimulate blood circulation",
+          "Pricing: Enquire for Price • Ergonomic non-slip handle",
+          "Essential tool for deshedding and removing loose dead fur"
+        ]
+      },
+    "dog_soap": {
+        "id": "dog_soap",
+        "name": "Dog Soap",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Grooming & Hygiene",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Medicated and herbal antibacterial dog bathing soap bar formulated with neem, aloe vera, and insect-repelling botanicals for complete coat hygiene.",
+        "variant": "Standard Bar",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Bar",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Antibacterial and antifungal herbal formula enriched with neem and aloe",
+          "Lathers richly to wash away dirt, ticks, and doggy odor",
+          "Pricing: Enquire for Price • Safe for routine canine bathing",
+          "Maintains natural skin moisture barrier"
+        ]
+      },
+    "dog_cages_1ft_to_6ft": {
+        "id": "dog_cages_1ft_to_6ft",
+        "name": "Dog Cages – 1 ft to 6 ft",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Habitats & Cages",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Heavy-duty powder-coated iron dog crates and kennel cages available in a comprehensive range from 1 ft to 6 ft with removable leak-proof waste trays.",
+        "variant": "1 ft to 6 ft Size Range",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "1 ft to 6 ft Range",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Complete size selection from 1 ft (small puppy) up to 6 ft (large guard dogs)",
+          "Corrosion-resistant powder coated wrought iron with double safety latches",
+          "Pricing: Enquire for Price (Size-specific pricing on request via WhatsApp)",
+          "Includes removable slide-out plastic/metal cleaning floor tray"
+        ]
+      },
+    "dog_bed": {
+        "id": "dog_bed",
+        "name": "Dog Bed",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Bedding & Comfort",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Ultra-soft orthopedic cushioned dog bed with raised bolster rim for neck support, anti-skid bottom, and washable fleece lining for cozy sleep.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Bed",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "High-density soft poly-fill cushion relieves pressure on canine joints",
+          "Raised bolster sides provide comfortable chin rest and security",
+          "Pricing: Enquire for Price • Available in small, medium, and jumbo sizes",
+          "Water-resistant anti-slip bottom fabric keeps bed securely in place"
+        ]
+      },
+    "dog_toys": {
+        "id": "dog_toys",
+        "name": "Dog Toys",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "dogs",
+        "categoryName": "Dog Accessories",
+        "filterCategory": "dog-accessories",
+        "subcategory": "Toys & Play",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Assorted interactive dog toys including heavy-duty braided rope tugs, durable squeaky rubber balls, and treat-dispensing chew puzzles.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Toy",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Non-toxic durable natural rubber and cotton rope materials",
+          "Promotes mental stimulation and active interactive fetch play",
+          "Pricing: Enquire for Price (Single & multipack options via WhatsApp)",
+          "Helps redirect chewing instincts away from furniture"
+        ]
+      },
+    "cat_toys": {
+        "id": "cat_toys",
+        "name": "Cat Toys",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "cats",
+        "categoryName": "Cat Accessories",
+        "filterCategory": "cat-accessories",
+        "subcategory": "Toys & Play",
+        "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Engaging interactive cat toys including catnip-filled plush mice, teaser feather wands, rattle jingle balls, and laser pointers for energetic indoor stalking.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Toy",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Awakens natural feline hunting instincts with feathers and catnip scent",
+          "Keeps indoor cats agile, active, and mentally stimulated",
+          "Pricing: Enquire for Price (Individual items & assortment packs via WhatsApp)",
+          "Safe pet-grade materials with no sharp edges"
+        ]
+      },
+    "cat_cage_2ft": {
+        "id": "cat_cage_2ft",
+        "name": "Cat Cage – 2 ft",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "cats",
+        "categoryName": "Cat Accessories",
+        "filterCategory": "cat-accessories",
+        "subcategory": "Habitats & Cages",
+        "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Spacious 2 ft coated metal cat enclosure cage featuring secure latch door, interior rest shelf, and slide-out bottom tray for safe indoor resting and recovery.",
+        "dimensions": "2 ft",
+        "variant": "2 ft",
+        "variants": [
+          {
+            "id": "2ft",
+            "name": "2 ft",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Size: 2 ft coated wire cage with excellent 360-degree ventilation",
+          "Includes elevated lounging platform and easy-clean slide-out floor tray",
+          "Pricing: Enquire for Price • Direct WhatsApp confirmation",
+          "Ideal for kittens, recovery care, post-op rest, and transport safety"
+        ]
+      },
+    "fish_toys": {
+        "id": "fish_toys",
+        "name": "Fish Toys (Aquarium Ornaments)",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "aquarium",
+        "categoryName": "Aquarium Accessories",
+        "filterCategory": "aquarium-accessories",
+        "subcategory": "Ornaments & Decor",
+        "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Fish-safe resin aquarium ornaments and floating play toys including diver figures, sunken shipwrecks, swim-through caves, and interactive mirrors for bettas.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Ornament",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "100% non-toxic, aquatic-safe resin and silicone construction",
+          "Smooth edges safe for delicate fish fins (Bettas, Guppies, Angelfish)",
+          "Pricing: Enquire for Price (Wide range of models available via WhatsApp)",
+          "Adds playful character and exploration caves to aquarium layouts"
+        ]
+      },
+    "hamster_cage": {
+        "id": "hamster_cage",
+        "name": "Hamster Cage",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "small-pets",
+        "categoryName": "Hamsters & Small Pets Accessories",
+        "filterCategory": "small-pets-accessories",
+        "subcategory": "Habitats & Cages",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Multi-tier hamster habitat cage equipped with exercise wheel, cozy sleeping house, feeding dish, water bottle, and tunnel exploration tubes.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Habitat",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Deep leak-proof plastic base accommodates thick burrowing bedding",
+          "Narrow wire spacing prevents escapes while ensuring ample airflow",
+          "Pricing: Enquire for Price • Various multi-level sizes available",
+          "Complete starter habitat with climbing tunnels and play platforms"
+        ]
+      },
+    "hamster_bedding": {
+        "id": "hamster_bedding",
+        "name": "Hamster Bedding",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "small-pets",
+        "categoryName": "Hamsters & Small Pets Accessories",
+        "filterCategory": "small-pets-accessories",
+        "subcategory": "Bedding & Hygiene",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Dust-extracted natural wood shavings and ultra-absorbent paper bedding that supports instinctive burrowing and superior odor control.",
+        "variant": "Standard Pack",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "99% dust-free to protect sensitive small pet respiratory airways",
+          "Holds tunnels securely for natural foraging and tunneling behavior",
+          "Pricing: Enquire for Price • Available in multiple pack weights",
+          "Exceptional moisture absorbency and ammonia neutralization"
+        ]
+      },
+    "hamster_feeding_bottle": {
+        "id": "hamster_feeding_bottle",
+        "name": "Hamster Feeding Bottle (Water Bottle)",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "small-pets",
+        "categoryName": "Hamsters & Small Pets Accessories",
+        "filterCategory": "small-pets-accessories",
+        "subcategory": "Feeding & Hydration",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Drip-free clear plastic water bottle with stainless steel twin-ball drinking nozzle and snap-on cage wire mounting clip.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Bottle",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Twin-ball stainless steel tube prevents water leakage and bedding dampness",
+          "Clear plastic reservoir allows instant water level checks",
+          "Pricing: Enquire for Price • Direct WhatsApp confirmation",
+          "Universal wire bracket attaches securely to any wire cage"
+        ]
+      },
+    "hamster_wheel": {
+        "id": "hamster_wheel",
+        "name": "Hamster Wheel (Running Wheel)",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "small-pets",
+        "categoryName": "Hamsters & Small Pets Accessories",
+        "filterCategory": "small-pets-accessories",
+        "subcategory": "Toys & Exercise",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Ultra-silent ball-bearing exercise running wheel with solid running track to protect delicate paws and provide vital nocturnal cardio.",
+        "variant": "Standard",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Silent Wheel",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Whisper-quiet dual ball-bearing mechanism ensures peaceful nights",
+          "Continuous solid running track eliminates tail and foot pinching hazards",
+          "Pricing: Enquire for Price • Available in freestanding or cage-mount",
+          "Essential exercise apparatus to keep hamsters fit and prevent stress"
+        ]
+      },
+    "hamster_bathing_sand": {
+        "id": "hamster_bathing_sand",
+        "name": "Hamster Bathing Sand",
+        "price": 0,
+        "isEnquiry": true,
+        "priceDisplay": "Enquire for Price",
+        "category": "small-pets",
+        "categoryName": "Hamsters & Small Pets Accessories",
+        "filterCategory": "small-pets-accessories",
+        "subcategory": "Grooming & Hygiene",
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        ],
+        "desc": "Sterilized 100% natural volcanic dust-free bathing sand that removes excess coat oils and keeps small pet fur fresh, fluffy, and clean without water.",
+        "variant": "Standard Pack",
+        "variants": [
+          {
+            "id": "standard",
+            "name": "Standard Pack",
+            "price": 0,
+            "isEnquiry": true,
+            "default": true
+          }
+        ],
+        "features": [
+          "Pure sterilized mineral sand with zero artificial fragrance or silica dust",
+          "Absorbs excess sebum and moisture to keep fur silky soft and odor-free",
+          "Pricing: Enquire for Price • WhatsApp confirmation",
+          "Essential hygienic spa activity for dwarf hamsters, syrians, and gerbils"
+        ]
+      }
   };
 
   // 4. HELPER ACCESSORS & GETTERS
