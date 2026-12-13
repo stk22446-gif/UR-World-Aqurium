@@ -416,7 +416,9 @@
             const variantSection = document.getElementById('productVariantSection');
             const variantSectionLabel = variantSection ? variantSection.querySelector('.product-section-label') : null;
             if (requiresSizeSelection && variantSectionLabel) {
-                variantSectionLabel.textContent = 'SELECT PACK SIZE';
+                if (product.filterCategory === 'fish-food') variantSectionLabel.textContent = 'SELECT PACK SIZE';
+                else if (product.subcategory === 'Aquarium Submersible Lamps') variantSectionLabel.textContent = 'SELECT MODEL';
+                else variantSectionLabel.textContent = 'SELECT SIZE';
             }
 
             let variantsList = [];
@@ -456,7 +458,8 @@
                 if (isEnquiry) {
                     lines.push(`Status: Enquiry for Price / Custom Quantity`);
                 } else if (requiresSizeSelection && !selectedVariant) {
-                    lines.push(`Pack Size: Please select (30g / 93g / 300g)`);
+                    const availNames = variantsList.map(v => v.name).join(' / ');
+                    lines.push(`Size: Please select (${availNames})`);
                 } else {
                     lines.push(`Price: ${formattedPrice}`);
                 }
@@ -606,7 +609,7 @@
                     waActionBtn.addEventListener('click', (e) => {
                         if (!selectedVariant) {
                             e.preventDefault();
-                            alert('Please select a pack size (30g, 93g, or 300g) before sending your WhatsApp order enquiry.');
+                            alert('Please select a size before sending your WhatsApp order enquiry.');
                             if (variantSection) variantSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
                         }
                     });
@@ -614,7 +617,7 @@
                 if (addBagBtn) {
                     addBagBtn.addEventListener('click', () => {
                         if (variantsList.length > 0 && !selectedVariant) {
-                            alert('Please select a pack size before adding to bag.');
+                            alert('Please select a size before adding to bag.');
                             if (variantSection) variantSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
                             return;
                         }

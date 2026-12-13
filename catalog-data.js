@@ -11,16 +11,16 @@
  * - Aquarium Fish & Shrimp (32 Freshwater, Exotic & Shrimp Varieties)
  * - Rabbits (1: Companion Rabbit with Baby, Adult, Young Pair variants)
  * 
- * APPROVED PET SHOP PRODUCTS (162):
+ * APPROVED PET SHOP PRODUCTS (137):
  * - Fish Food (28 Products)
  * - Aquarium Accessories: Stones & Pebbles (11 Varieties)
  * - Indian Fish Tanks (9 Tanks with Tank Top)
  * - Imported Fish Tanks (18 Tanks: 6x8x8 Set, PF Series, RS Series)
  * - Fish Bowls (5 Sizes: 4" to 12")
  * - Wall-Mounted Tanks (5 Sizes: 4" to 12")
- * - Aquarium Accessories: Fish Nets (7 Sizes: 3" to 12")
+ * - Aquarium Accessories: Fish Net (1 Product with 7 Sizes: 3" to 12")
  * - Aquarium Accessories: Air Pumps & Filters (22 Items)
- * - Aquarium Accessories: Submersible Lamps (5 Items: Bluepet BL 20F..60F)
+ * - Aquarium Accessories: Submersible Lamp (1 Product with 5 Models: BL 20F..60F)
  * - Aquarium Accessories: Bio Sponge (4 Items: XY2535..XY380)
  * - Aquarium Accessories: UV Light (1 Item: BLF01)
  * - Aquarium Accessories: Turtle Stand (1 Item: TL40 - Enquire for Price)
@@ -3215,7 +3215,7 @@
       "categoryName": "Fish Tank",
       "filterCategory": "fish-tank",
       "subcategory": "Indian Tank",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797191613/fish_tank_12x6x6_blue_roof_top.webp",
       "desc": "Compact clear-glass Indian aquarium tank (12x6x6 inches) with protective tank top, ideal for Betta or desktop aquascaping.",
       "dimensions": "12x6x6 inches",
       "features": [
@@ -3224,18 +3224,8 @@
         "Actual store price: ₹450",
         "Verified stock at UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "12x6x6 inches",
-          "price": 450,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "12x6x6 inches"
     },
     "tank_indian_12x6x8": {
@@ -3246,7 +3236,7 @@
       "categoryName": "Fish Tank",
       "filterCategory": "fish-tank",
       "subcategory": "Indian Tank",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797191613/fish_tank_12x6x8_with_tank_top.webp",
       "desc": "Clear-glass Indian aquarium tank (12x6x8 inches) with protective top lid for nano setups and small freshwater fish.",
       "dimensions": "12x6x8 inches",
       "features": [
@@ -3255,18 +3245,8 @@
         "Actual store price: ₹600",
         "Direct pickup & delivery from UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "12x6x8 inches",
-          "price": 600,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "12x6x8 inches"
     },
     "tank_indian_18x9x12": {
@@ -3277,7 +3257,7 @@
       "categoryName": "Fish Tank",
       "filterCategory": "fish-tank",
       "subcategory": "Indian Tank",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797191614/fish_tank_18x9x12_with_top_measurements.webp",
       "desc": "Spacious starter Indian aquarium tank (18x9x12 inches) with fitted tank top, ideal for community fish and live plants.",
       "dimensions": "18x9x12 inches",
       "features": [
@@ -3286,18 +3266,8 @@
         "Actual store price: ₹950",
         "Safe packaging and prompt customer assistance"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "18x9x12 inches",
-          "price": 950,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "18x9x12 inches"
     },
     "tank_indian_24x12x12": {
@@ -3308,7 +3278,7 @@
       "categoryName": "Fish Tank",
       "filterCategory": "fish-tank",
       "subcategory": "Indian Tank",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797191615/fish_tank_24x12x12_with_tank_top.webp",
       "desc": "Classic 2-foot Indian aquarium tank (24x12x12 inches) with fitted tank top for planted aquascapes and tropical fish.",
       "dimensions": "24x12x12 inches",
       "features": [
@@ -3317,18 +3287,8 @@
         "Actual store price: ₹1,500",
         "UR WORLD AQUARIUM & PET SHOP verified product"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "24x12x12 inches",
-          "price": 1500,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "24x12x12 inches"
     },
     "tank_indian_24x12x15": {
@@ -3339,7 +3299,7 @@
       "categoryName": "Fish Tank",
       "filterCategory": "fish-tank",
       "subcategory": "Indian Tank",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797191616/fish_tank_24x12x15_with_tank_top.webp",
       "desc": "Extra-height 2-foot Indian glass tank (24x12x15 inches) with top lid, providing greater water volume and vertical aquascaping.",
       "dimensions": "24x12x15 inches",
       "features": [
@@ -3348,18 +3308,8 @@
         "Actual store price: ₹1,850",
         "Immediate stock availability"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "24x12x15 inches",
-          "price": 1850,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "24x12x15 inches"
     },
     "tank_indian_30x12x15_8mm": {
@@ -3370,7 +3320,7 @@
       "categoryName": "Fish Tank",
       "filterCategory": "fish-tank",
       "subcategory": "Indian Tank",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797191616/fish_tank_30x12x15_8mm_with_top.webp",
       "desc": "Heavy-duty 2.5-foot Indian glass tank (30x12x15 inches) built with durable 8mm glass and fitted tank top.",
       "dimensions": "30x12x15 inches (8mm Glass)",
       "features": [
@@ -3379,18 +3329,8 @@
         "Actual store price: ₹2,750",
         "Supported by UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "30x12x15 inches (8mm Glass)",
-          "price": 2750,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "30x12x15 inches (8mm Glass)"
     },
     "tank_indian_36x15x18_8mm": {
@@ -3401,7 +3341,7 @@
       "categoryName": "Fish Tank",
       "filterCategory": "fish-tank",
       "subcategory": "Indian Tank",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797191612/fish_tank_36x15x18_with_tank_top_8mm.webp",
       "desc": "Premium 3-foot wide-body Indian aquarium tank (36x15x18 inches) crafted with 8mm glass and top lid for display biotopes.",
       "dimensions": "36x15x18 inches (8mm Glass)",
       "features": [
@@ -3410,18 +3350,8 @@
         "Actual store price: ₹5,000",
         "Ideal for Cichlids, Goldfish and expansive natural layouts"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "36x15x18 inches (8mm Glass)",
-          "price": 5000,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "36x15x18 inches (8mm Glass)"
     },
     "tank_indian_36x12x15_8mm": {
@@ -3432,7 +3362,7 @@
       "categoryName": "Fish Tank",
       "filterCategory": "fish-tank",
       "subcategory": "Indian Tank",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797191612/fish_tank_36x12x15_8mm_with_top.webp",
       "desc": "Standard 3-foot Indian aquarium tank (36x12x15 inches) crafted with sturdy 8mm glass and fitted tank top.",
       "dimensions": "36x12x15 inches (8mm Glass)",
       "features": [
@@ -3441,18 +3371,8 @@
         "Actual store price: ₹3,950",
         "Quality checked at UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "36x12x15 inches (8mm Glass)",
-          "price": 3950,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "36x12x15 inches (8mm Glass)"
     },
     "tank_indian_48x12x15_8mm": {
@@ -3463,7 +3383,7 @@
       "categoryName": "Fish Tank",
       "filterCategory": "fish-tank",
       "subcategory": "Indian Tank",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797191612/fish_tank_48x12x15_with_tank_top_8mm.webp",
       "desc": "Impressive 4-foot Indian show tank (48x12x15 inches) built with 8mm glass and protective top lid for expansive aquatic communities.",
       "dimensions": "48x12x15 inches (8mm Glass)",
       "features": [
@@ -3472,18 +3392,8 @@
         "Actual store price: ₹6,000",
         "Safe local delivery and handling support"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1544943910-4c1dc44a04d5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "48x12x15 inches (8mm Glass)",
-          "price": 6000,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "48x12x15 inches (8mm Glass)"
     },
 
@@ -3496,7 +3406,7 @@
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797192501/fish_tank_6x8x8_curved_front_side_view.webp",
       "desc": "Complete all-in-one imported nano aquarium kit (6x8x8 inches) featuring built-in tank top, overhead LED lighting, and internal filtration.",
       "dimensions": "6x8x8 inches",
       "features": [
@@ -3505,18 +3415,8 @@
         "Actual store price: ₹1,500",
         "Plug & play setup backed by UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "6x8x8 inches",
-          "price": 1500,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "6x8x8 inches"
     },
     "tank_pf_200": {
@@ -3527,7 +3427,7 @@
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797192587/pf_200_tank_19x14x21cm.webp",
       "desc": "Imported curved-edge mini glass aquarium PF 200 with integrated hood, filtration, and lighting.",
       "model": "PF 200",
       "features": [
@@ -3536,18 +3436,8 @@
         "Actual store price: ₹1,300",
         "Integrated filtration and hood lighting included"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "PF 200",
-          "price": 1300,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "PF 200"
     },
     "tank_pf_235": {
@@ -3558,7 +3448,7 @@
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797192844/pf_235_tank_with_measurements.webp",
       "desc": "Imported curved-glass aquarium PF 235 featuring an integrated hood system, lighting, and internal filter.",
       "model": "PF 235",
       "features": [
@@ -3567,18 +3457,8 @@
         "Actual store price: ₹1,800",
         "Tested and verified by UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "PF 235",
-          "price": 1800,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "PF 235"
     },
     "tank_pf_285": {
@@ -3589,7 +3469,7 @@
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797192867/pf285_16l_curved_glass_tank_realistic_measurements.webp",
       "desc": "Imported curved-glass aquarium PF 285 equipped with matching top cover, pump filter, and LED illumination.",
       "model": "PF 285",
       "features": [
@@ -3598,153 +3478,19 @@
         "Actual store price: ₹2,450",
         "Ready to scape and stock"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "PF 285",
-          "price": 2450,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "PF 285"
     },
-    "tank_pf_385": {
-      "id": "tank_pf_385",
-      "name": "PF 385",
-      "price": 3400,
-      "category": "aquarium",
-      "categoryName": "Imported Tank",
-      "filterCategory": "imported-tank",
-      "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
-      "desc": "Mid-sized imported aquarium PF 385 with curved seamless front corners, complete with filtration and hood light.",
-      "model": "PF 385",
-      "features": [
-        "Model: PF 385 curved glass system",
-        "Seamless bent glass front for unhindered aquatic observation",
-        "Actual store price: ₹3,400",
-        "Includes multi-stage filtration compartment"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "PF 385",
-          "price": 3400,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "PF 385"
-    },
-    "tank_pf_420": {
-      "id": "tank_pf_420",
-      "name": "PF 420",
-      "price": 4500,
-      "category": "aquarium",
-      "categoryName": "Imported Tank",
-      "filterCategory": "imported-tank",
-      "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
-      "desc": "Imported showcase aquarium PF 420 featuring high-clarity curved glass, top filtration system, and hood lighting.",
-      "model": "PF 420",
-      "features": [
-        "Model: PF 420 luxury imported aquarium",
-        "Stately proportions with integrated high-efficiency pump and light",
-        "Actual store price: ₹4,500",
-        "Premium finish from UR WORLD AQUARIUM & PET SHOP"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "PF 420",
-          "price": 4500,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "PF 420"
-    },
-    "tank_pf_520": {
-      "id": "tank_pf_520",
-      "name": "PF 520",
-      "price": 4900,
-      "category": "aquarium",
-      "categoryName": "Imported Tank",
-      "filterCategory": "imported-tank",
-      "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
-      "desc": "Imported display aquarium PF 520 with spacious water capacity, sleek curved glass front, and complete filtration set.",
-      "model": "PF 520",
-      "features": [
-        "Model: PF 520 imported aquarium setup",
-        "Enhanced depth and height for elaborate aquascapes",
-        "Actual store price: ₹4,900",
-        "Complete set ready for immediate setup"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "PF 520",
-          "price": 4900,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "PF 520"
-    },
-    "tank_pf_620": {
-      "id": "tank_pf_620",
-      "name": "PF 620",
-      "price": 5500,
-      "category": "aquarium",
-      "categoryName": "Imported Tank",
-      "filterCategory": "imported-tank",
-      "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
-      "desc": "Large imported curved-glass aquarium PF 620 featuring top filtration compartment, LED lighting hood, and seamless finish.",
-      "model": "PF 620",
-      "features": [
-        "Model: PF 620 large imported showcase aquarium",
-        "Panoramic bent-glass front without obstructive corner seams",
-        "Actual store price: ₹5,500",
-        "Comprehensive warranty support from UR WORLD AQUARIUM"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "PF 620",
-          "price": 5500,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "PF 620"
-    },
-    "tank_rs_230": {
-      "id": "tank_rs_230",
-      "name": "RS 230",
+    "tank_rs_230_el": {
+      "id": "tank_rs_230_el",
+      "name": "RS 230EL",
       "price": 1700,
       "category": "aquarium",
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797193639/rs_230el_aquarium_with_measurements.webp",
       "desc": "Imported RS Series curved-glass desktop aquarium RS 230 with built-in filtration and overhead lighting.",
       "model": "RS 230",
       "features": [
@@ -3753,29 +3499,19 @@
         "Actual store price: ₹1,700",
         "Authentic RS Series equipment"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "RS 230",
-          "price": 1700,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "RS 230"
     },
-    "tank_rs_300": {
-      "id": "tank_rs_300",
-      "name": "RS 300",
+    "tank_rs_300_a": {
+      "id": "tank_rs_300_a",
+      "name": "RS 300A",
       "price": 2200,
       "category": "aquarium",
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797194172/rs_300a_aquarium_measurements.webp",
       "desc": "Imported RS Series aquarium RS 300 with seamless panoramic glass view, top filtration system, and lighting.",
       "model": "RS 300",
       "features": [
@@ -3784,112 +3520,72 @@
         "Actual store price: ₹2,200",
         "Verified stock at UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "RS 300",
-          "price": 2200,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "RS 300"
     },
-    "tank_rs_380": {
-      "id": "tank_rs_380",
-      "name": "RS 380",
+    "tank_rs_380_a": {
+      "id": "tank_rs_380_a",
+      "name": "RS 380A",
       "price": 3600,
       "category": "aquarium",
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797194556/rs380a_aquarium_measurements.webp",
       "desc": "Imported RS Series curved-glass tank RS 380 equipped with high-efficiency filtration and bright LED hood.",
-      "model": "RS 380",
+      "model": "RS 380A",
       "features": [
         "Model: RS 380 imported series",
         "Seamless bent glass front for vivid aquatic viewing",
         "Actual store price: ₹3,600",
         "Complete with motor pump and lighting bar"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "RS 380",
-          "price": 3600,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "RS 380"
+      "gallery": [],
+      "variants": [],
+      "variant": "RS 380A"
     },
-    "tank_rs_480": {
-      "id": "tank_rs_480",
-      "name": "RS 480",
+    "tank_rs_480_a": {
+      "id": "tank_rs_48_a",
+      "name": "RS 480A",
       "price": 4800,
       "category": "aquarium",
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797195095/rs_480a_aquarium_measurements.webp",
       "desc": "Imported panoramic aquarium RS 480 with curved corners, complete overhead trickle filter, and hood system.",
-      "model": "RS 480",
+      "model": "RS 480A",
       "features": [
         "Model: RS 480 imported aquarium",
         "Wide panoramic front glass with matching hood and filter",
         "Actual store price: ₹4,800",
         "Direct store pickup and delivery support"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "RS 480",
-          "price": 4800,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "RS 480"
+      "gallery": [],
+      "variants": [],
+      "variant": "RS 480A"
     },
-    "tank_rs_580": {
-      "id": "tank_rs_580",
-      "name": "RS 580",
+    "tank_rs_580_a": {
+      "id": "tank_rs_580_a",
+      "name": "RS 580A",
       "price": 5500,
       "category": "aquarium",
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797194679/rs_580a_aquarium_measurements.webp",
       "desc": "Spacious imported aquarium RS 580 featuring panoramic viewing, integrated filtration, and multi-mode lighting.",
-      "model": "RS 580",
+      "model": "RS 580A",
       "features": [
         "Model: RS 580 imported series",
         "Heavy-duty top filter box with ample media capacity",
         "Actual store price: ₹5,500",
         "Ideal for community fish and live planted aquascapes"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "RS 580",
-          "price": 5500,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "RS 580"
+      "gallery": [],
+      "variants": [],
+      "variant": "RS 580A"
     },
     "tank_rs_600_b": {
       "id": "tank_rs_600_b",
@@ -3899,7 +3595,7 @@
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797194693/rs600b_2ft_aquarium_with_measurements.webp",
       "desc": "Premium imported aquarium RS 600 B with curved seamless glass, built-in trickle filter, and durable top hood.",
       "model": "RS 600 B",
       "features": [
@@ -3908,18 +3604,8 @@
         "Actual store price: ₹6,200",
         "Quality certified by UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "RS 600 B",
-          "price": 6200,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "RS 600 B"
     },
     "tank_rs_700_el": {
@@ -3930,7 +3616,7 @@
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797194735/rs_700el_aquarium_measurements.webp",
       "desc": "Imported electronic series aquarium RS 700 EL featuring advanced LED lighting, robust top filter, and large capacity.",
       "model": "RS 700 EL",
       "features": [
@@ -3939,18 +3625,8 @@
         "Actual store price: ₹7,500",
         "Stunning centerpiece for home and office living rooms"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "RS 700 EL",
-          "price": 7500,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "RS 700 EL"
     },
     "tank_rs_800_el": {
@@ -3961,7 +3637,7 @@
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797194783/rs800el_128l_aquarium_with_measurements.webp",
       "desc": "Large showcase imported aquarium RS 800 EL with curved glass construction, high-flow filtration, and bright illumination.",
       "model": "RS 800 EL",
       "features": [
@@ -3970,18 +3646,8 @@
         "Actual store price: ₹9,500",
         "Full warranty support from UR WORLD AQUARIUM"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "RS 800 EL",
-          "price": 9500,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "RS 800 EL"
     },
     "tank_rs_1000_el": {
@@ -3992,7 +3658,7 @@
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797194874/rs_1000el_aquarium_measurements.webp",
       "desc": "Grand 1-meter imported luxury aquarium RS 1000 EL with curved panoramic front, heavy-duty filtration, and modern lighting.",
       "model": "RS 1000 EL",
       "features": [
@@ -4001,18 +3667,8 @@
         "Actual store price: ₹14,500",
         "White glove doorstep delivery available"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "RS 1000 EL",
-          "price": 14500,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "RS 1000 EL"
     },
     "tank_rs_1200_el": {
@@ -4023,7 +3679,7 @@
       "categoryName": "Imported Tank",
       "filterCategory": "imported-tank",
       "subcategory": "Imported Tank",
-      "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797194860/rs1200el_4ft_aquarium_45w_led_measurements.webp",
       "desc": "Flagship 1.2-meter imported luxury display aquarium RS 1200 EL with expansive water volume and top-tier filtration.",
       "model": "RS 1200 EL",
       "features": [
@@ -4032,18 +3688,8 @@
         "Actual store price: ₹18,000",
         "Exclusive display setup from UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "RS 1200 EL",
-          "price": 18000,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "RS 1200 EL"
     },
 
@@ -4056,7 +3702,7 @@
       "categoryName": "Fish Bowl",
       "filterCategory": "fish-bowl",
       "subcategory": "Fish Bowl",
-      "image": "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797195442/fish_bowl_4_inch_reference_style.webp",
       "desc": "Clear glass round fish bowl (4 inch diameter) for miniature aquatic accents and desktop ornamentation.",
       "dimensions": "4 Inch",
       "features": [
@@ -4065,18 +3711,8 @@
         "Actual store price: ₹59",
         "Quality checked at UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "4 Inch",
-          "price": 59,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "4 Inch"
     },
     "fish_bowl_6_inch": {
@@ -4087,7 +3723,7 @@
       "categoryName": "Fish Bowl",
       "filterCategory": "fish-bowl",
       "subcategory": "Fish Bowl",
-      "image": "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797195380/fish_bowl_6_inch_product_display.webp",
       "desc": "Clear spherical glass fish bowl (6 inch diameter) for small decorative plants and aquatic displays.",
       "dimensions": "6 Inch",
       "features": [
@@ -4096,18 +3732,8 @@
         "Actual store price: ₹99",
         "Immediate stock availability"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "6 Inch",
-          "price": 99,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "6 Inch"
     },
     "fish_bowl_8_inch": {
@@ -4118,7 +3744,7 @@
       "categoryName": "Fish Bowl",
       "filterCategory": "fish-bowl",
       "subcategory": "Fish Bowl",
-      "image": "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797195452/fish_bowl_8_inch_product_display.webp",
       "desc": "Classic clear glass fish bowl (8 inch diameter) suitable for single small fish setups and planted nano spheres.",
       "dimensions": "8 Inch",
       "features": [
@@ -4127,18 +3753,8 @@
         "Actual store price: ₹159",
         "UR WORLD AQUARIUM & PET SHOP certified"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "8 Inch",
-          "price": 159,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "8 Inch"
     },
     "fish_bowl_10_inch": {
@@ -4149,7 +3765,7 @@
       "categoryName": "Fish Bowl",
       "filterCategory": "fish-bowl",
       "subcategory": "Fish Bowl",
-      "image": "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797195506/fish_bowl_10_inch.webp",
       "desc": "Generous clear glass fish bowl (10 inch diameter) offering clear 360-degree viewing.",
       "dimensions": "10 Inch",
       "features": [
@@ -4158,18 +3774,8 @@
         "Actual store price: ₹349",
         "Safe shipping and pickup support"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "10 Inch",
-          "price": 349,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "10 Inch"
     },
     "fish_bowl_12_inch": {
@@ -4180,7 +3786,7 @@
       "categoryName": "Fish Bowl",
       "filterCategory": "fish-bowl",
       "subcategory": "Fish Bowl",
-      "image": "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797195601/fish_bowl_12_inch.webp",
       "desc": "Large heavy-duty glass fish bowl (12 inch diameter) for stunning desktop biotope globes.",
       "dimensions": "12 Inch",
       "features": [
@@ -4189,18 +3795,8 @@
         "Actual store price: ₹495",
         "Available at UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "12 Inch",
-          "price": 495,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "12 Inch"
     },
 
@@ -4213,7 +3809,7 @@
       "categoryName": "Wall Tank",
       "filterCategory": "wall-tank",
       "subcategory": "Wall Mounted Tank",
-      "image": "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797195808/wall_mounted_tank_4_inch.webp",
       "desc": "Modern wall-hanging round aquarium (4 inch) for space-saving vertical wall decor.",
       "dimensions": "4 Inch",
       "features": [
@@ -4222,18 +3818,8 @@
         "Actual store price: ₹250",
         "Space-saving contemporary aquatic decor"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "4 Inch",
-          "price": 250,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "4 Inch"
     },
     "wall_tank_6_inch": {
@@ -4244,7 +3830,7 @@
       "categoryName": "Wall Tank",
       "filterCategory": "wall-tank",
       "subcategory": "Wall Mounted Tank",
-      "image": "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797195977/wall_mounted_tank_6_inch.webp",
       "desc": "Sleek wall-mounted bubble aquarium (6 inch) creating a living art portrait on any interior wall.",
       "dimensions": "6 Inch",
       "features": [
@@ -4253,18 +3839,8 @@
         "Actual store price: ₹350",
         "Verified stock at UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "6 Inch",
-          "price": 350,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "6 Inch"
     },
     "wall_tank_8_inch": {
@@ -4275,7 +3851,7 @@
       "categoryName": "Wall Tank",
       "filterCategory": "wall-tank",
       "subcategory": "Wall Mounted Tank",
-      "image": "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797195999/wall_mounted_tank_8_inch_product_display.webp",
       "desc": "Wall-hanging spherical display aquarium (8 inch) with pre-drilled wall mounting hook point.",
       "dimensions": "8 Inch",
       "features": [
@@ -4284,18 +3860,8 @@
         "Actual store price: ₹550",
         "Quick wall installation system"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "8 Inch",
-          "price": 550,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "8 Inch"
     },
     "wall_tank_10_inch": {
@@ -4306,7 +3872,7 @@
       "categoryName": "Wall Tank",
       "filterCategory": "wall-tank",
       "subcategory": "Wall Mounted Tank",
-      "image": "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797196087/wall_mounted_tank_10_inch.webp",
       "desc": "Spacious wall-mounted acrylic tank (10 inch) for aquatic greenery and eye-catching living wall decor.",
       "dimensions": "10 Inch",
       "features": [
@@ -4315,18 +3881,8 @@
         "Actual store price: ₹750",
         "UR WORLD AQUARIUM & PET SHOP verified item"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "10 Inch",
-          "price": 750,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "10 Inch"
     },
     "wall_tank_12_inch": {
@@ -4337,7 +3893,7 @@
       "categoryName": "Wall Tank",
       "filterCategory": "wall-tank",
       "subcategory": "Wall Mounted Tank",
-      "image": "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797196072/wall_mounted_tank_12_inch_product_display.webp",
       "desc": "Large wall-mounted bubble aquarium (12 inch) providing a dramatic panoramic living focal point.",
       "dimensions": "12 Inch",
       "features": [
@@ -4346,18 +3902,8 @@
         "Actual store price: ₹850",
         "Immediate stock availability"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "12 Inch",
-          "price": 850,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
+      "gallery": [],
+      "variants": [],
       "variant": "12 Inch"
     },
 
@@ -4365,224 +3911,63 @@
     // AQUARIUM ACCESSORIES (EQUIPMENT & HARDWARE)
     // ==========================================
     // --- Fish Nets ---
-    "fish_net_3_inch": {
-      "id": "fish_net_3_inch",
-      "name": "Fish Net 3 Inch",
+    "fish_net": {
+      "id": "fish_net",
+      "name": "Fish Net",
       "price": 50,
       "category": "aquarium",
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Fish Net",
-      "image": "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80",
-      "desc": "Fine mesh soft catch fish net (3 inch) for delicate fry, small tetras, and nano aquarium maintenance.",
-      "dimensions": "3 Inch",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797196564/fish_net_multi_sizes.webp",
+      "desc": "Fine soft-mesh aquarium fish catch net with rust-resistant vinyl-coated handle, available in 7 sizes from 3 Inch to 12 Inch.",
+      "dimensions": "3 Inch to 12 Inch",
       "features": [
-        "3 Inch ultra-soft fine mesh net",
-        "Rust-resistant vinyl-coated wire handle",
-        "Actual store price: ₹50",
-        "Safe for delicate fins and juvenile fish"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "3 Inch",
-          "price": 50,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "3 Inch"
-    },
-    "fish_net_4_inch": {
-      "id": "fish_net_4_inch",
-      "name": "Fish Net 4 Inch",
-      "price": 80,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Fish Net",
-      "image": "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80",
-      "desc": "Durable fine mesh fish net (4 inch) with coated handle for catching small freshwater fish without injury.",
-      "dimensions": "4 Inch",
-      "features": [
-        "4 Inch durable soft mesh net",
-        "Comfortable grip handle with hanging loop",
-        "Actual store price: ₹80",
-        "UR WORLD AQUARIUM & PET SHOP standard supply"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "4 Inch",
-          "price": 80,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "4 Inch"
-    },
-    "fish_net_5_inch": {
-      "id": "fish_net_5_inch",
-      "name": "Fish Net 5 Inch",
-      "price": 100,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Fish Net",
-      "image": "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80",
-      "desc": "Standard aquarium fish net (5 inch) with reinforced handle for safe transfer and tank cleaning.",
-      "dimensions": "5 Inch",
-      "features": [
-        "5 Inch multi-purpose fish net",
-        "Reinforced braided wire handle for added strength",
-        "Actual store price: ₹100",
-        "Immediate stock availability"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "5 Inch",
-          "price": 100,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "5 Inch"
-    },
-    "fish_net_6_inch": {
-      "id": "fish_net_6_inch",
-      "name": "Fish Net 6 Inch",
-      "price": 120,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Fish Net",
-      "image": "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80",
-      "desc": "Versatile catch net (6 inch) with flexible fine mesh for community and medium-sized aquarium fish.",
-      "dimensions": "6 Inch",
-      "features": [
-        "6 Inch wide-mouth catch net",
-        "Deep pocket design prevents active fish from jumping out",
-        "Actual store price: ₹120",
-        "Certified safe for all freshwater species"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "6 Inch",
-          "price": 120,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "6 Inch"
-    },
-    "fish_net_8_inch": {
-      "id": "fish_net_8_inch",
-      "name": "Fish Net 8 Inch",
-      "price": 150,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Fish Net",
-      "image": "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80",
-      "desc": "Deep-pocket fish net (8 inch) with heavy-duty handle for Goldfish, Cichlids, and quick tank maintenance.",
-      "dimensions": "8 Inch",
-      "features": [
-        "8 Inch heavy-duty fish net",
-        "Long sturdy handle reaching deep into 2-foot to 3-foot tanks",
-        "Actual store price: ₹150",
-        "UR WORLD AQUARIUM & PET SHOP verified item"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "8 Inch",
-          "price": 150,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "8 Inch"
-    },
-    "fish_net_10_inch": {
-      "id": "fish_net_10_inch",
-      "name": "Fish Net 10 Inch",
-      "price": 250,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Fish Net",
-      "image": "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80",
-      "desc": "Large heavy-duty fish net (10 inch) for large freshwater species, koi tanks, and pond setups.",
-      "dimensions": "10 Inch",
-      "features": [
-        "10 Inch commercial-grade fish net",
-        "Heavy-gauge reinforced triple wire handle",
-        "Actual store price: ₹250",
-        "Ideal for Oscars, Arowanas, and large Cichlids"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "10 Inch",
-          "price": 250,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "10 Inch"
-    },
-    "fish_net_12_inch": {
-      "id": "fish_net_12_inch",
-      "name": "Fish Net 12 Inch",
-      "price": 300,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Fish Net",
-      "image": "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80",
-      "desc": "Extra-large commercial grade aquarium net (12 inch) for big Cichlids, Arowanas, and pond maintenance.",
-      "dimensions": "12 Inch",
-      "features": [
-        "12 Inch extra-large display & pond net",
-        "Extra deep soft mesh preventing stress and scale damage",
-        "Actual store price: ₹300",
+        "Ultra-soft fine mesh net safe for delicate fins, fry, and scales",
+        "Rust-resistant vinyl-coated wire handle for comfortable grip",
+        "Available sizes: 3 Inch (₹50), 4 Inch (₹80), 5 Inch (₹100), 6 Inch (₹120), 8 Inch (₹150), 10 Inch (₹250), 12 Inch (₹300)",
         "Stocked at UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?auto=format&fit=crop&w=800&q=80"
-      ],
+      "gallery": [],
       "variants": [
         {
-          "id": "standard",
+          "id": "3-inch",
+          "name": "3 Inch",
+          "price": 50
+        },
+        {
+          "id": "4-inch",
+          "name": "4 Inch",
+          "price": 80
+        },
+        {
+          "id": "5-inch",
+          "name": "5 Inch",
+          "price": 100
+        },
+        {
+          "id": "6-inch",
+          "name": "6 Inch",
+          "price": 120
+        },
+        {
+          "id": "8-inch",
+          "name": "8 Inch",
+          "price": 150
+        },
+        {
+          "id": "10-inch",
+          "name": "10 Inch",
+          "price": 250
+        },
+        {
+          "id": "12-inch",
           "name": "12 Inch",
-          "price": 300,
-          "isEnquiry": false,
-          "default": true
+          "price": 300
         }
-      ],
-      "variant": "12 Inch"
+      ]
     },
-
     // --- Air Pumps & Filters (RS, BL, Dolphin, Power, Liquid, Hang-On & Magnetic Glass Filters) ---
     "air_pump_rs_180": {
       "id": "air_pump_rs_180",
@@ -4592,7 +3977,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797196761/rs_180_aquarium_air_pump.webp",
       "desc": "Compact high-efficiency aquarium air pump RS 180 providing steady aeration and silent operation.",
       "model": "RS 180",
       "features": [
@@ -4602,7 +3987,7 @@
         "Reliable continuous oxygen supply"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797196761/rs_180_aquarium_air_pump.webp"
       ],
       "variants": [
         {
@@ -4623,7 +4008,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797196821/bluepet_bl106_air_pump.webp",
       "desc": "Reliable single-outlet air pump BL 106 for steady oxygenation in small and medium aquariums.",
       "model": "BL 106",
       "features": [
@@ -4633,7 +4018,7 @@
         "Tested by UR WORLD AQUARIUM & PET SHOP"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797196821/bluepet_bl106_air_pump.webp"
       ],
       "variants": [
         {
@@ -4654,7 +4039,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197121/dophin_ap1502_aquarium_air_pump.webp",
       "desc": "Heavy-duty dual outlet aquarium air pump Dolphin 1502 delivering strong pressure and quiet performance.",
       "model": "Dolphin 1502",
       "features": [
@@ -4664,7 +4049,7 @@
         "Long-life durable diaphragm mechanism"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197121/dophin_ap1502_aquarium_air_pump.webp"
       ],
       "variants": [
         {
@@ -4685,7 +4070,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797196922/dophin_ap1501_air_pump.webp",
       "desc": "Powerful single outlet air pump Dolphin 1501 engineered for consistent airflow and longevity.",
       "model": "Dolphin 1501",
       "features": [
@@ -4695,7 +4080,7 @@
         "Official Dolphin aquatic product"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797196922/dophin_ap1501_air_pump.webp"
       ],
       "variants": [
         {
@@ -4716,7 +4101,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197467/sobo_wp_850f_4W.webp",
       "desc": "Energy-efficient 4W internal submersible filter providing biological and mechanical filtration for nano tanks.",
       "wattage": "4W",
       "features": [
@@ -4726,7 +4111,7 @@
         "Ideal for nano tanks up to 1 foot"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197467/sobo_wp_850f_4W.webp"
       ],
       "variants": [
         {
@@ -4747,7 +4132,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197371/rselectrical_rs148e_internal_filter_6w.webp",
       "desc": "Quiet 6W internal power filter with aerator venturi for 1-1.5ft freshwater aquariums.",
       "wattage": "6W",
       "features": [
@@ -4757,7 +4142,7 @@
         "UR WORLD AQUARIUM & PET SHOP tested"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197371/rselectrical_rs148e_internal_filter_6w.webp"
       ],
       "variants": [
         {
@@ -4778,7 +4163,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197489/rs_electrical_rs1000f_internal_filter15W_rectangular.webp",
       "desc": "Submersible 15W internal aquarium filter offering powerful circulation and crystal-clear water.",
       "wattage": "15W",
       "features": [
@@ -4788,7 +4173,7 @@
         "Suitable for 1.5ft to 2ft aquariums"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197489/rs_electrical_rs1000f_internal_filter15W_rectangular.webp"
       ],
       "variants": [
         {
@@ -4809,7 +4194,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197709/bluepet_bl_1100f_internal_filter18W.webp",
       "desc": "High-output 18W internal aquarium filter with dual action mechanical sponge filtration.",
       "wattage": "18W",
       "features": [
@@ -4819,7 +4204,7 @@
         "Verified stock at UR WORLD AQUARIUM & PET SHOP"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197709/bluepet_bl_1100f_internal_filter18W.webp"
       ],
       "variants": [
         {
@@ -4832,99 +4217,7 @@
       ],
       "variant": "18W"
     },
-    "filter_25w": {
-      "id": "filter_25w",
-      "name": "Filter 25W",
-      "price": 750,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
-      "desc": "Robust 25W internal power filter for medium to large aquariums with high bioload.",
-      "wattage": "25W",
-      "features": [
-        "Power: 25W heavy duty submersible filter",
-        "Powerful current creation and waste removal",
-        "Actual store price: ₹750",
-        "Suitable for 2.5ft to 3ft tanks"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "25W",
-          "price": 750,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "25W"
-    },
-    "filter_30w": {
-      "id": "filter_30w",
-      "name": "Filter 30W",
-      "price": 850,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
-      "desc": "Heavy-duty 30W internal aquarium power filter delivering vigorous water circulation and oxygenation.",
-      "wattage": "30W",
-      "features": [
-        "Power: 30W high-capacity power filter",
-        "Triple chamber sponge filtration for high bioload setups",
-        "Actual store price: ₹850",
-        "Immediate stock availability"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "30W",
-          "price": 850,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "30W"
-    },
-    "filter_35w": {
-      "id": "filter_35w",
-      "name": "Filter 35W",
-      "price": 900,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
-      "desc": "High-performance 35W submersible power filter for large community and cichlid tanks.",
-      "wattage": "35W",
-      "features": [
-        "Power: 35W maximum output internal filter",
-        "Strong circulation prevents dead zones in 3ft-4ft tanks",
-        "Actual store price: ₹900",
-        "UR WORLD AQUARIUM certified quality"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "35W",
-          "price": 900,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "35W"
-    },
+
     "rs_liquid_filter_18w": {
       "id": "rs_liquid_filter_18w",
       "name": "RS Liquid Filter 18W",
@@ -4933,7 +4226,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197933/rs_2002_submersible_internal_filter18W.webp",
       "desc": "RS Series 18W top overhead liquid filter with spray bar for optimal biological and mechanical purification.",
       "wattage": "18W",
       "features": [
@@ -4943,7 +4236,7 @@
         "Provides crystal clear oxygenated water"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797197933/rs_2002_submersible_internal_filter18W.webp"
       ],
       "variants": [
         {
@@ -4956,37 +4249,7 @@
       ],
       "variant": "18W"
     },
-    "rs_liquid_filter_25w": {
-      "id": "rs_liquid_filter_25w",
-      "name": "RS Liquid Filter 25W",
-      "price": 950,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
-      "desc": "RS Series 25W overhead trickle filter system ensuring crystal clear, well-aerated aquarium water.",
-      "wattage": "25W",
-      "features": [
-        "Model: RS Series 25W overhead liquid filter",
-        "Large top filter box with ample media capacity",
-        "Actual store price: ₹950",
-        "Quality checked at UR WORLD AQUARIUM & PET SHOP"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "25W",
-          "price": 950,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "25W"
-    },
+
     "rs_liquid_filter_35w": {
       "id": "rs_liquid_filter_35w",
       "name": "RS Liquid Filter 35W",
@@ -4995,7 +4258,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198037/rs_3320f_liquid_filter30W.webp",
       "desc": "Heavy-duty RS Series 35W top overhead liquid filter for heavy waste removal and rapid water cycling.",
       "wattage": "35W",
       "features": [
@@ -5005,7 +4268,7 @@
         "Complete set with pump, hoses, and filter box"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198037/rs_3320f_liquid_filter30W.webp"
       ],
       "variants": [
         {
@@ -5026,7 +4289,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198342/rs_1000_waterfall_style_bio_filter.webp",
       "desc": "Compact hang-on-back (HOB) waterfall filter RS 1000 for nano tanks and quiet surface skimming.",
       "model": "RS 1000",
       "features": [
@@ -5036,7 +4299,7 @@
         "Adjustable flow control and surface skimming action"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198342/rs_1000_waterfall_style_bio_filter.webp"
       ],
       "variants": [
         {
@@ -5057,7 +4320,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198356/rs_electrical_rs2000_waterfall_bio_filter.webp",
       "desc": "Hang-on-back waterfall filter RS 2000 with multi-stage filter cartridge and adjustable flow control.",
       "model": "RS 2000",
       "features": [
@@ -5067,7 +4330,7 @@
         "Gentle waterfall return enriches water with dissolved oxygen"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198356/rs_electrical_rs2000_waterfall_bio_filter.webp"
       ],
       "variants": [
         {
@@ -5088,7 +4351,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198502/rs_3000_waterfall_style_bio_filter.webp",
       "desc": "Large capacity hang-on filter RS 3000 providing extensive media space and oxygenating waterfall return.",
       "model": "RS 3000",
       "features": [
@@ -5098,7 +4361,7 @@
         "Verified stock at UR WORLD AQUARIUM & PET SHOP"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198502/rs_3000_waterfall_style_bio_filter.webp"
       ],
       "variants": [
         {
@@ -5119,7 +4382,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198527/rs_electrical_rs4000_waterfall_bio_filter.webp",
       "desc": "High-capacity external hang-on filter RS 4000 with surface skimmer and multi-chamber media compartments.",
       "model": "RS 4000",
       "features": [
@@ -5129,7 +4392,7 @@
         "Excellent choice for 2ft to 3ft planted and community tanks"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198527/rs_electrical_rs4000_waterfall_bio_filter.webp"
       ],
       "variants": [
         {
@@ -5150,7 +4413,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198757/rs_06_magnetic_cleaner.webp",
       "desc": "Strong magnetic glass cleaner and internal algae scrubber RS 06 for nano glass tanks.",
       "model": "RS 06",
       "features": [
@@ -5160,7 +4423,7 @@
         "Scratch-free cleaning pad for nano aquariums"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198757/rs_06_magnetic_cleaner.webp"
       ],
       "variants": [
         {
@@ -5181,7 +4444,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198812/Aquarium_Magnetic_Glass_Filter_RS_09.webp",
       "desc": "Medium magnetic glass cleaner RS 09 with comfortable grip and non-scratch cleaning pads.",
       "model": "RS 09",
       "features": [
@@ -5191,7 +4454,7 @@
         "UR WORLD AQUARIUM & PET SHOP verified item"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198812/Aquarium_Magnetic_Glass_Filter_RS_09.webp"
       ],
       "variants": [
         {
@@ -5212,7 +4475,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198866/rs_11_magnetic_cleaner.webp",
       "desc": "Heavy-duty floating magnetic glass scrubber RS 11 for tanks with up to 10mm glass thickness.",
       "model": "RS 11",
       "features": [
@@ -5222,7 +4485,7 @@
         "Suitable for 8mm to 10mm glass show tanks"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198866/rs_11_magnetic_cleaner.webp"
       ],
       "variants": [
         {
@@ -5243,7 +4506,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Air Pumps & Filters",
-      "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198891/rs_electrical_rs12_magnetic_glass_cleaner.webp",
       "desc": "Extra-strong commercial grade magnetic glass cleaner RS 12 for thick glass show tanks.",
       "model": "RS 12",
       "features": [
@@ -5253,7 +4516,7 @@
         "Stocked at UR WORLD AQUARIUM & PET SHOP"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797198891/rs_electrical_rs12_magnetic_glass_cleaner.webp"
       ],
       "variants": [
         {
@@ -5268,194 +4531,55 @@
     },
 
     // --- Aquarium Submersible Lamps (Bluepet BL Series) ---
-    "bluepet_bl_20f": {
-      "id": "bluepet_bl_20f",
-      "name": "Bluepet BL 20F",
+    "bluepet_submersible_lamp": {
+      "id": "bluepet_submersible_lamp",
+      "name": "Bluepet Submersible Lamp",
       "price": 250,
       "category": "aquarium",
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Aquarium Submersible Lamps",
-      "image": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80",
-      "desc": "Submersible waterproof LED aquarium light bar Bluepet BL 20F for bright natural fish illumination.",
-      "model": "BL 20F",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797199432/bluepet_bl_20f_to_bl_60f_product_display.webp",
+      "desc": "Submersible waterproof LED aquarium light bar (Bluepet BL Series) for bright natural fish illumination, available in BL 20F through BL 60F models.",
+      "model": "Bluepet BL 20F – BL 60F",
       "features": [
-        "Model: Bluepet BL 20F submersible LED lamp",
-        "100% waterproof design with high-adhesion suction cups",
-        "Actual store price: ₹250",
-        "Low power consumption with high lumen output"
+        "100% waterproof submersible LED design with high-adhesion suction cups",
+        "Low power consumption with high lumen output for vibrant fish colouration",
+        "Available models: BL 20F (₹250), BL 30F (₹350), BL 40F (₹450), BL 50F (₹550), BL 60F (₹650)",
+        "Available at UR WORLD AQUARIUM & PET SHOP"
       ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80"
-      ],
+      "gallery": [],
       "variants": [
         {
-          "id": "standard",
-          "name": "BL 20F",
-          "price": 250,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "BL 20F"
-    },
-    "bluepet_bl_30f": {
-      "id": "bluepet_bl_30f",
-      "name": "Bluepet BL 30F",
-      "price": 350,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Aquarium Submersible Lamps",
-      "image": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80",
-      "desc": "Bluepet BL 30F submersible LED lamp designed for vibrant color enhancement in 1ft to 1.5ft aquariums.",
-      "model": "BL 30F",
-      "features": [
-        "Model: Bluepet BL 30F submersible LED",
-        "Spectrally balanced illumination highlights natural fish color",
-        "Actual store price: ₹350",
-        "Quality tested at UR WORLD AQUARIUM & PET SHOP"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
+          "id": "bl-20f",
+          "name": "Bluepet BL 20F",
+          "price": 250
+        },
         {
-          "id": "standard",
-          "name": "BL 30F",
-          "price": 350,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "BL 30F"
-    },
-    "bluepet_bl_40f": {
-      "id": "bluepet_bl_40f",
-      "name": "Bluepet BL 40F",
-      "price": 450,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Aquarium Submersible Lamps",
-      "image": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80",
-      "desc": "Energy-efficient Bluepet BL 40F submersible underwater LED lamp with suction mount brackets.",
-      "model": "BL 40F",
-      "features": [
-        "Model: Bluepet BL 40F submersible LED bar",
-        "Even underwater light distribution for 1.5ft-2ft tanks",
-        "Actual store price: ₹450",
-        "Safe low-voltage operation"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
+          "id": "bl-30f",
+          "name": "Bluepet BL 30F",
+          "price": 350
+        },
         {
-          "id": "standard",
-          "name": "BL 40F",
-          "price": 450,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "BL 40F"
-    },
-    "bluepet_bl_50f": {
-      "id": "bluepet_bl_50f",
-      "name": "Bluepet BL 50F",
-      "price": 550,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Aquarium Submersible Lamps",
-      "image": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80",
-      "desc": "High-brightness submersible aquarium LED lamp Bluepet BL 50F for 2ft to 2.5ft aquariums.",
-      "model": "BL 50F",
-      "features": [
-        "Model: Bluepet BL 50F underwater lamp",
-        "High PAR output supporting live freshwater plants",
-        "Actual store price: ₹550",
-        "Immediate stock availability"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
+          "id": "bl-40f",
+          "name": "Bluepet BL 40F",
+          "price": 450
+        },
         {
-          "id": "standard",
-          "name": "BL 50F",
-          "price": 550,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "BL 50F"
-    },
-    "bluepet_bl_60f": {
-      "id": "bluepet_bl_60f",
-      "name": "Bluepet BL 60F",
-      "price": 650,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Aquarium Submersible Lamps",
-      "image": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80",
-      "desc": "Full-length submersible LED light bar Bluepet BL 60F for large 2.5ft to 3ft show aquariums.",
-      "model": "BL 60F",
-      "features": [
-        "Model: Bluepet BL 60F submersible LED lamp",
-        "Full coverage illumination for large display setups",
-        "Actual store price: ₹650",
-        "UR WORLD AQUARIUM & PET SHOP verified item"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
+          "id": "bl-50f",
+          "name": "Bluepet BL 50F",
+          "price": 550
+        },
         {
-          "id": "standard",
-          "name": "BL 60F",
-          "price": 650,
-          "isEnquiry": false,
-          "default": true
+          "id": "bl-60f",
+          "name": "Bluepet BL 60F",
+          "price": 650
         }
-      ],
-      "variant": "BL 60F"
+      ]
     },
-
     // --- Bio Sponge Filters ---
-    "bio_sponge_xy2535": {
-      "id": "bio_sponge_xy2535",
-      "name": "Bio Sponge XY2535",
-      "price": 150,
-      "category": "aquarium",
-      "categoryName": "Aquarium Accessories",
-      "filterCategory": "aquarium-accessories",
-      "subcategory": "Bio Sponge",
-      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
-      "desc": "Dense biochemical sponge filter XY2535 providing gentle biological filtration for breeding tanks and fry.",
-      "model": "XY2535",
-      "features": [
-        "Model: Biochemical Sponge Filter XY2535",
-        "Fine pore structure prevents baby shrimp and fry from suction",
-        "Actual store price: ₹150",
-        "Connects directly to any standard air pump"
-      ],
-      "gallery": [
-        "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80"
-      ],
-      "variants": [
-        {
-          "id": "standard",
-          "name": "XY2535",
-          "price": 150,
-          "isEnquiry": false,
-          "default": true
-        }
-      ],
-      "variant": "XY2535"
-    },
+
     "bio_sponge_xy180": {
       "id": "bio_sponge_xy180",
       "name": "Bio Sponge XY180",
@@ -5464,7 +4588,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Bio Sponge",
-      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797199747/xinyou_xj_180_sponge_filter_product_display.webp",
       "desc": "High-efficiency biochemical air-driven sponge filter XY180 for Betta, shrimp, and hospital aquariums.",
       "model": "XY180",
       "features": [
@@ -5474,7 +4598,7 @@
         "UR WORLD AQUARIUM & PET SHOP tested"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797199747/xinyou_xj_180_sponge_filter_product_display.webp"
       ],
       "variants": [
         {
@@ -5495,7 +4619,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Bio Sponge",
-      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797199784/xinyou_xy280_sponge_filter_rectangular.webp",
       "desc": "Heavy-duty standing bio sponge filter XY280 featuring multilayer porous foam for dense nitrifying bacteria colonization.",
       "model": "XY280",
       "features": [
@@ -5505,7 +4629,7 @@
         "Excellent biological filtration for Discus and breeding tanks"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797199784/xinyou_xy280_sponge_filter_rectangular.webp"
       ],
       "variants": [
         {
@@ -5526,7 +4650,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Bio Sponge",
-      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797199893/xinyou_xj_380_sponge_filter_product_display.webp",
       "desc": "Extra-large biochemical sponge filter XY380 for superior biological filtration in large community and discus tanks.",
       "model": "XY380",
       "features": [
@@ -5536,7 +4660,7 @@
         "Available at UR WORLD AQUARIUM & PET SHOP"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797199893/xinyou_xj_380_sponge_filter_product_display.webp"
       ],
       "variants": [
         {
@@ -5559,7 +4683,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "UV Light",
-      "image": "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797199917/bluepet_bl_f01_reptile_uv_lamp_rectangular.webp",
       "desc": "Submersible UV sterilizer clarifier lamp BLF01 for controlling green water algae blooms and harmful waterborne pathogens.",
       "model": "BLF01",
       "features": [
@@ -5569,7 +4693,7 @@
         "Essential for crystal-clear show tanks"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797199917/bluepet_bl_f01_reptile_uv_lamp_rectangular.webp"
       ],
       "variants": [
         {
@@ -5594,7 +4718,7 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Turtle Stand",
-      "image": "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200047/green_turtle_basking_platform_product_display.webp",
       "desc": "Adjustable basking dock and platform stand TL40 for aquatic turtles, terrapins, and amphibians.",
       "model": "TL40",
       "variant": "Standard",
@@ -5614,7 +4738,7 @@
         "Contact UR WORLD AQUARIUM & PET SHOP on WhatsApp for details"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200047/green_turtle_basking_platform_product_display.webp"
       ]
     },
 
@@ -5630,7 +4754,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Bird Cages",
-      "image": "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200284/bird_cage_15x12x12_rectangular.webp",
       "desc": "Compact wire bird cage (1ft x 1ft) with perches, feeder cups, and pull-out cleaning tray for single finches or small canaries.",
       "dimensions": "1ft x 1ft",
       "features": [
@@ -5640,7 +4764,7 @@
         "Removable pull-out tray for effortless cleaning"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200284/bird_cage_15x12x12_rectangular.webp"
       ],
       "variants": [
         {
@@ -5661,7 +4785,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Bird Cages",
-      "image": "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200297/bird_cage_1ft_x_1ft_product_display.webp",
       "desc": "Sturdy wire bird cage (15x12x12 inches) with secure door latch, perches, and removable tray for small birds.",
       "dimensions": "15x12x12 inches",
       "features": [
@@ -5671,7 +4795,7 @@
         "UR WORLD AQUARIUM & PET SHOP verified item"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200297/bird_cage_1ft_x_1ft_product_display.webp"
       ],
       "variants": [
         {
@@ -5692,7 +4816,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Bird Cages",
-      "image": "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200509/bird_cage_18x12x15_product_display.webp",
       "desc": "Spacious pet bird cage (18x12x15 inches) suitable for Budgerigars, Lovebirds, or pairs of small finches.",
       "dimensions": "18x12x15 inches",
       "features": [
@@ -5702,7 +4826,7 @@
         "Immediate stock availability"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200509/bird_cage_18x12x15_product_display.webp"
       ],
       "variants": [
         {
@@ -5723,7 +4847,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Bird Cages",
-      "image": "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200480/bird_cage_24x16x16_rectangular.webp",
       "desc": "Generous 2-foot bird cage (24x16x16 inches) providing ample flight and play space for Cockatiels and Conures.",
       "dimensions": "24x16x16 inches",
       "features": [
@@ -5733,7 +4857,7 @@
         "Ideal for Cockatiels, Conures, and Lovebirds"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200480/bird_cage_24x16x16_rectangular.webp"
       ],
       "variants": [
         {
@@ -5754,7 +4878,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Bird Cages",
-      "image": "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200547/bird_cage_30x15x15_rectangular.webp",
       "desc": "Flight bird cage (30x15x15 inches) designed for horizontal wing flapping, ideal for Lovebirds and Cockatiels.",
       "dimensions": "30x15x15 inches",
       "features": [
@@ -5764,7 +4888,7 @@
         "Heavy-duty powder-coated wire finish"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200547/bird_cage_30x15x15_rectangular.webp"
       ],
       "variants": [
         {
@@ -5785,7 +4909,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Bird Cages",
-      "image": "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200735/bird_cage_36x36x18_product_display.webp",
       "desc": "Extra-large premium bird cage (36x36x18 inches) offering expansive multi-tier room for large parakeets, conures, or colonies.",
       "dimensions": "36x36x18 inches",
       "features": [
@@ -5795,7 +4919,7 @@
         "Premium construction backed by UR WORLD AQUARIUM & PET SHOP"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200735/bird_cage_36x36x18_product_display.webp"
       ],
       "variants": [
         {
@@ -5818,7 +4942,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Wooden Cages",
-      "image": "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200707/wooden_bird_cage_18x15x12_rectangular.webp",
       "desc": "Handcrafted natural wood aviary cage (18x15x12 inches) with wire mesh frontage and easy-clean slide bottom.",
       "dimensions": "18x15x12 inches",
       "features": [
@@ -5828,7 +4952,7 @@
         "Removable slide-out cleaning tray"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200707/wooden_bird_cage_18x15x12_rectangular.webp"
       ],
       "variants": [
         {
@@ -5849,7 +4973,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Wooden Cages",
-      "image": "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200799/wooden_bird_cage_24x15x12_rectangular.webp",
       "desc": "Traditional handcrafted wooden bird cage (24x15x12 inches) providing a warm, quiet habitat for songbirds.",
       "dimensions": "24x15x12 inches",
       "features": [
@@ -5859,7 +4983,7 @@
         "UR WORLD AQUARIUM & PET SHOP verified item"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200799/wooden_bird_cage_24x15x12_rectangular.webp"
       ],
       "variants": [
         {
@@ -5880,7 +5004,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Wooden Cages",
-      "image": "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200884/wooden_bird_cage_30x18x24_product_display.webp",
       "desc": "Large deluxe wooden aviary habitat (30x18x24 inches) featuring sturdy timber frame and dual access doors.",
       "dimensions": "30x18x24 inches",
       "features": [
@@ -5890,7 +5014,7 @@
         "Immediate stock availability"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200884/wooden_bird_cage_30x18x24_product_display.webp"
       ],
       "variants": [
         {
@@ -5913,7 +5037,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Breeding Boxes",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200858/bird_breeding_box_6x6x6_rectangular.webp",
       "desc": "Natural wood nesting and breeding box (6x6x6 inches) with inspection lid and perch for Budgerigars and finches.",
       "dimensions": "6x6x6 inches",
       "features": [
@@ -5923,7 +5047,7 @@
         "Designed for Budgies, Finches, and small birds"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200858/bird_breeding_box_6x6x6_rectangular.webp"
       ],
       "variants": [
         {
@@ -5944,7 +5068,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Breeding Boxes",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200953/breeding_box_6x8x8_rectangular.webp",
       "desc": "Wooden bird breeding box (6x8x8 inches) offering safe dark nesting space and recessed bottom for Lovebirds.",
       "dimensions": "6x8x8 inches",
       "features": [
@@ -5954,7 +5078,7 @@
         "Perfect for Lovebirds and African Lovebirds"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200953/breeding_box_6x8x8_rectangular.webp"
       ],
       "variants": [
         {
@@ -5975,7 +5099,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Breeding Boxes",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200979/breeding_box_10x12x8_product_display.webp",
       "desc": "Roomy timber breeding box (10x12x8 inches) specifically designed for Cockatiels and larger parakeets.",
       "dimensions": "10x12x8 inches",
       "features": [
@@ -5985,7 +5109,7 @@
         "Suited for Cockatiels and Conures"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200979/breeding_box_10x12x8_product_display.webp"
       ],
       "variants": [
         {
@@ -6006,7 +5130,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Breeding Boxes",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797201101/breeding_box_12x8x8_product_display.webp",
       "desc": "Horizontal wooden breeding nesting box (12x8x8 inches) with top inspection flap for Conures and Cockatiels.",
       "dimensions": "12x8x8 inches",
       "features": [
@@ -6016,7 +5140,7 @@
         "UR WORLD AQUARIUM & PET SHOP certified"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797201101/breeding_box_12x8x8_product_display.webp"
       ],
       "variants": [
         {
@@ -6039,7 +5163,7 @@
       "categoryName": "Bird Accessories",
       "filterCategory": "bird-accessories",
       "subcategory": "Lovebird Breeding Pots",
-      "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797201075/lovebird_breeding_pot_with_cap_6inch.webp",
       "desc": "Traditional earthenware terracotta breeding pot (6 inch) with matching protective cap for Lovebirds and small birds.",
       "dimensions": "6 Inch",
       "features": [
@@ -6049,7 +5173,7 @@
         "Natural clay maintains optimal humidity and nest temperature"
       ],
       "gallery": [
-        "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797201075/lovebird_breeding_pot_with_cap_6inch.webp"
       ],
       "variants": [
         {
@@ -6949,9 +6073,9 @@
       "categoryName": "Aquarium Accessories",
       "filterCategory": "aquarium-accessories",
       "subcategory": "Ornaments & Decor",
-      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200068/fish_toys_aquarium_ornaments_rectangular.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797200068/fish_toys_aquarium_ornaments_rectangular.webp"
       ],
       "desc": "Fish-safe resin aquarium ornaments and floating play toys including diver figures, sunken shipwrecks, swim-through caves, and interactive mirrors for bettas.",
       "variant": "Standard",
