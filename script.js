@@ -131,9 +131,13 @@ function renderShopProducts() {
     const filterCat = p.filterCategory || p.category || "";
     const isEnquiry = p.isEnquiry || p.price === 0;
 
+    const isMultiSize = Boolean(p.requiresSizeSelection && Array.isArray(p.variants) && p.variants.length > 1);
     let priceHtml = "";
     if (isEnquiry) {
       priceHtml = `<strong class="product-price">Enquire for Price</strong>`;
+    } else if (isMultiSize) {
+      const minVarPrice = Math.min(...p.variants.map((v) => Number(v.price) || 0));
+      priceHtml = `<strong class="product-price">From ${formatINR(minVarPrice)}</strong>`;
     } else if (p.mrp && p.mrp > p.price) {
       priceHtml = `<span class="product-mrp-strike">MRP ₹${p.mrp}</span><strong class="product-price">${formatINR(p.price)}</strong>`;
     } else {
@@ -145,6 +149,11 @@ function renderShopProducts() {
       const waEnquiryText = encodeURIComponent(`Hi UR WORLD AQUARIUM & PET SHOP! I would like to enquire about: ${p.name}. Could you please share pricing and availability?`);
       actionButtonsHtml = `
         <a class="btn-shop-enquire" href="https://wa.me/919980039294?text=${waEnquiryText}" target="_blank" rel="noopener" title="Enquire on WhatsApp">ENQUIRE</a>
+        <a class="btn-product-details" href="product-detail.html?id=${p.id}" title="View Details">VIEW DETAILS &rarr;</a>
+      `;
+    } else if (isMultiSize) {
+      actionButtonsHtml = `
+        <a class="add-button" href="product-detail.html?id=${p.id}" title="Select Pack Size" style="text-decoration:none; display:inline-flex; align-items:center; justify-content:center;">SELECT SIZE</a>
         <a class="btn-product-details" href="product-detail.html?id=${p.id}" title="View Details">VIEW DETAILS &rarr;</a>
       `;
     } else {
@@ -632,12 +641,19 @@ function renderCart() {
       .map((item) => {
         if (item.isLiveAnimal) {
           const itemPrice = item.price || 0;
+          const itemGender = item.gender !== undefined ? item.gender : (item.options && item.options.gender) || '';
+          const itemAge = item.age !== undefined ? item.age : (item.options && item.options.age) || '';
+          const itemQtyType = item.quantityType || (item.options && item.options.quantityType) || 'Single';
+          const metaParts = [];
+          if (itemGender) metaParts.push(`Gender: ${itemGender}`);
+          if (itemAge) metaParts.push(`Age/Stage: ${itemAge}`);
+          metaParts.push(`Qty Type: ${itemQtyType}`);
           return `
             <div class="cart-row">
               <div class="cart-item-details">
                 <strong>${item.name}</strong>
                 <span class="cart-pet-badge">Live Companion Reservation</span>
-                <span class="cart-pet-meta">Gender: ${item.gender || (item.options && item.options.gender) || 'Verified'} &bull; Age/Stage: ${item.age || (item.options && item.options.age) || 'Standard'} &bull; Qty Type: ${item.quantityType || (item.options && item.options.quantityType) || 'Single'}</span>
+                <span class="cart-pet-meta">${metaParts.join(' &bull; ')}</span>
                 <span class="cart-item-price">${formatINR(itemPrice)} (Deposit: ${formatINR(item.deposit || 2000)})</span>
               </div>
               <div class="cart-item-actions">
@@ -698,6 +714,7 @@ function addToCart(productId, quantity = 1, variant = null) {
   let cartItemId = productId;
   let itemPrice = prod.price;
   let variantName = "";
+  let itemImage = prod.image || "";
 
   if (variant) {
     if (typeof variant === "object") {
@@ -705,6 +722,7 @@ function addToCart(productId, quantity = 1, variant = null) {
       cartItemId = `${baseId}__${varId}`;
       itemPrice = variant.price !== undefined ? variant.price : prod.price;
       variantName = variant.name || variant.label || "";
+      if (variant.image) itemImage = variant.image;
     } else if (typeof variant === "string") {
       cartItemId = `${baseId}__${variant}`;
       variantName = variant;
@@ -716,6 +734,7 @@ function addToCart(productId, quantity = 1, variant = null) {
     existing.qty += qtyToAdd;
     if (variantName && !existing.variant) existing.variant = variantName;
     if (itemPrice !== undefined) existing.price = itemPrice;
+    if (itemImage) existing.image = itemImage;
   } else {
     cart.push({
       id: cartItemId,
@@ -724,7 +743,7 @@ function addToCart(productId, quantity = 1, variant = null) {
       variant: variantName,
       price: itemPrice,
       qty: qtyToAdd,
-      image: prod.image || ""
+      image: itemImage
     });
   }
   saveCart();
@@ -937,7 +956,8 @@ if (checkoutButton) {
         const prod = products[item.id] || (window.PRODUCTS_CATALOG && window.PRODUCTS_CATALOG[item.id]);
         const name = prod ? prod.name : item.name;
         const price = prod ? prod.price : (item.price || 0);
-        return `• ${name} (Qty: ${item.qty}) — ${formatINR(price * item.qty)}`;
+        const varLabel = item.variant ? ` (${item.variant})` : "";
+        return `• ${name}${varLabel} (Qty: ${item.qty}) — ${formatINR(price * item.qty)}`;
       })
       .join("\n");
 

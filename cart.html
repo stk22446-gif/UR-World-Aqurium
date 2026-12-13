@@ -9,8 +9,8 @@
         content="UR WORLD AQUARIUM & PET SHOP — Shopping Bag, Live Animal Reservations, and Checkout Enquiry. Your One-Stop Destination for Pets & Pet Essentials." />
     <title>Shopping Bag &amp; Reservations | UR WORLD AQUARIUM &amp; PET SHOP</title>
 
-    <link rel="icon" type="image/png"
-        href="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png" />
+    <link rel="icon" type="image/webp"
+        href="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -46,7 +46,7 @@
     <header class="site-header" id="top">
         <a class="brand" href="index.html" aria-label="UR-WORLD-AQUARIUM Home">
             <img class="brand-logo"
-                src="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png"
+                src="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp"
                 alt="UR-WORLD-AQUARIUM Official Logo" width="46" height="46" />
             <span class="brand-text">
                 <span class="brand-name">UR-WORLD<span class="brand-accent">-AQUARIUM</span></span>
@@ -140,7 +140,7 @@
                 <div class="footer-col footer-col-brand">
                     <a class="brand footer-brand" href="index.html" aria-label="UR-WORLD-AQUARIUM Home">
                         <img class="brand-logo"
-                            src="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png"
+                            src="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp"
                             alt="UR-WORLD-AQUARIUM Official Logo" width="46" height="46" />
                         <span class="brand-text">
                             <span class="brand-name">UR-WORLD<span class="brand-accent">-AQUARIUM</span></span>
@@ -261,9 +261,10 @@
                     name: item.name || (pet ? pet.name : 'Live Companion Animal'),
                     breed: item.breed || (pet ? pet.breed : 'Purebred Companion'),
                     category: item.category || (pet ? pet.category : 'Companion'),
-                    gender: item.gender || (item.options && item.options.gender) || 'Verified',
-                    age: item.age || (item.options && item.options.age) || 'Young',
+                    gender: item.category === 'birds' ? '' : (item.gender || (item.options && item.options.gender) || 'Verified'),
+                    age: item.category === 'birds' ? (item.age || (item.options && item.options.age) || '') : (item.age || (item.options && item.options.age) || 'Young'),
                     quantityType: item.quantityType || (item.options && item.options.quantityType) || 'Single',
+                    variant: item.variant || '',
                     price: Number(item.price || (pet ? pet.price : 0)),
                     deposit: item.deposit || (pet ? pet.reservationDeposit : 2000),
                     image: item.image || (pet && pet.gallery && pet.gallery[0]) || 'https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=600&q=80',
@@ -340,8 +341,8 @@
                                     ${item.breed ? `<div style="font-size:12px; color:#55DDEB; margin-bottom:4px; font-weight:600;">Breed / Lineage: ${item.breed}</div>` : ''}
                                     
                                     <div class="cart-animal-specs">
-                                        <span class="cart-spec-chip">Gender: <strong>${item.gender}</strong></span>
-                                        <span class="cart-spec-chip">Age &amp; Stage: <strong>${item.age}</strong></span>
+                                        ${item.gender ? `<span class="cart-spec-chip">Gender: <strong>${item.gender}</strong></span>` : ''}
+                                        ${item.age ? `<span class="cart-spec-chip">Age &amp; Stage: <strong>${item.age}</strong></span>` : ''}
                                         <span class="cart-spec-chip">Quantity Type: <strong>${item.quantityType}</strong></span>
                                         <span class="cart-spec-chip">Health: <strong>Verified &amp; Vaccinated</strong></span>
                                     </div>
@@ -545,7 +546,11 @@
                     msg += `${index + 1}. *${item.name}*\n`;
                     if (item.breed) msg += `   • Breed / Species: ${item.breed}\n`;
                     if (item.variant) msg += `   • Selected Variant: ${item.variant}\n`;
-                    msg += `   • Selected: Gender: ${item.gender || 'Standard'} | Age & Stage: ${item.age || 'Standard'} | Quantity Type: ${item.quantityType || 'Single'}\n`;
+                    const selParts = [];
+                    if (item.gender) selParts.push(`Gender: ${item.gender}`);
+                    if (item.age) selParts.push(`Age & Stage: ${item.age}`);
+                    selParts.push(`Quantity Type: ${item.quantityType || 'Single'}`);
+                    msg += `   • Selected: ${selParts.join(' | ')}\n`;
                     msg += `   • Valuation: ₹${price.toLocaleString('en-IN')}${deposit}\n`;
                 });
                 msg += `\n_Live Animal Note: Companion availability, health & vaccination documents, reservation confirmation, and physical handover must be confirmed directly with UR WORLD AQUARIUM & PET SHOP._\n\n`;

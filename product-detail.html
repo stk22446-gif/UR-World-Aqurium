@@ -9,13 +9,13 @@
         content="UR WORLD AQUARIUM & PET SHOP — Premium Pet Food, Accessories, Habitats, and Aquatic Essentials. Your One-Stop Destination for Pets & Pet Essentials." />
     <meta property="og:title" id="ogTitle" content="Product Details | UR WORLD AQUARIUM &amp; PET SHOP" />
     <meta property="og:image" id="ogImage"
-        content="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png" />
+        content="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp" />
     <title id="productPageTitle">Product Details | UR WORLD AQUARIUM &amp; PET SHOP</title>
 
-    <link rel="icon" type="image/png"
-        href="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png" />
+    <link rel="icon" type="image/webp"
+        href="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp" />
     <link rel="apple-touch-icon"
-        href="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png" />
+        href="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,7 +53,7 @@
     <header class="site-header" id="top">
         <a class="brand" href="index.html" aria-label="UR-WORLD-AQUARIUM Home">
             <img class="brand-logo"
-                src="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png"
+                src="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp"
                 alt="UR-WORLD-AQUARIUM Official Logo" width="46" height="46" />
             <span class="brand-text">
                 <span class="brand-name">UR-WORLD<span class="brand-accent">-AQUARIUM</span></span>
@@ -225,7 +225,7 @@
                 <div class="footer-col footer-col-brand">
                     <a class="brand footer-brand" href="#top" aria-label="UR-WORLD-AQUARIUM Back to top">
                         <img class="brand-logo"
-                            src="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png"
+                            src="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp"
                             alt="UR-WORLD-AQUARIUM Official Badge Logo" width="48" height="48" loading="lazy" />
                         <span class="brand-text">
                             <span class="brand-name">UR-WORLD<span class="brand-accent">-AQUARIUM</span></span>
@@ -392,17 +392,20 @@
             if (titleEl) titleEl.textContent = product.name;
 
             const priceEl = document.getElementById('productPriceAmount');
+            const requiresSizeSelection = Boolean(product.requiresSizeSelection);
             function renderMainPrice(currentPrice) {
                 if (!priceEl) return;
                 if (isEnquiry) {
                     priceEl.textContent = 'Enquire for Price';
+                } else if (requiresSizeSelection && !selectedVariant && Array.isArray(product.variants) && product.variants.length > 1) {
+                    const minPrice = Math.min(...product.variants.map(v => Number(v.price) || 0));
+                    priceEl.textContent = `From ₹${minPrice.toLocaleString('en-IN')}`;
                 } else if (product.mrp && product.mrp > currentPrice) {
                     priceEl.innerHTML = `<span class="product-mrp-strike" style="text-decoration: line-through; opacity: 0.65; margin-right: 10px; font-size: 0.8em; font-weight: 500;">MRP ₹${Number(product.mrp).toLocaleString('en-IN')}</span><span>₹${Number(currentPrice).toLocaleString('en-IN')}</span>`;
                 } else {
                     priceEl.textContent = `₹${Number(currentPrice).toLocaleString('en-IN')}`;
                 }
             }
-            renderMainPrice(product.price);
 
             const descEl = document.getElementById('productDescription');
             if (descEl) descEl.textContent = product.desc;
@@ -411,6 +414,10 @@
             const variantsContainer = document.getElementById('productVariantsContainer');
             const currentVariantLabel = document.getElementById('currentVariantLabel');
             const variantSection = document.getElementById('productVariantSection');
+            const variantSectionLabel = variantSection ? variantSection.querySelector('.product-section-label') : null;
+            if (requiresSizeSelection && variantSectionLabel) {
+                variantSectionLabel.textContent = 'SELECT PACK SIZE';
+            }
 
             let variantsList = [];
             if (Array.isArray(product.variants) && product.variants.length > 0) {
@@ -421,7 +428,8 @@
                 variantsList = [{ id: 'standard', name: 'Standard Size', price: product.price, default: true }];
             }
 
-            let selectedVariant = variantsList.find(v => v.default) || variantsList[0];
+            let selectedVariant = requiresSizeSelection ? null : (variantsList.find(v => v.default) || variantsList[0]);
+            renderMainPrice(selectedVariant ? selectedVariant.price : product.price);
 
             function updateWhatsAppLink() {
                 const waBtn = document.getElementById('btnProductWhatsApp');
@@ -441,11 +449,14 @@
 
                 const hasVariants = Array.isArray(product.variants) && product.variants.length > 0;
                 if (hasVariants && selectedVariant && selectedVariant.name) {
-                    lines.push(`Variant / Size: ${selectedVariant.name}`);
+                    const sizeLabel = requiresSizeSelection ? 'Pack Size' : 'Variant / Size';
+                    lines.push(`${sizeLabel}: ${selectedVariant.name}`);
                 }
 
                 if (isEnquiry) {
                     lines.push(`Status: Enquiry for Price / Custom Quantity`);
+                } else if (requiresSizeSelection && !selectedVariant) {
+                    lines.push(`Pack Size: Please select (30g / 93g / 300g)`);
                 } else {
                     lines.push(`Price: ${formattedPrice}`);
                 }
@@ -462,9 +473,24 @@
             }
 
             function updateVariantUI() {
-                if (!selectedVariant) return;
+                if (!selectedVariant) {
+                    if (currentVariantLabel && requiresSizeSelection) {
+                        currentVariantLabel.textContent = 'Required — Choose a pack size';
+                    }
+                    updateWhatsAppLink();
+                    return;
+                }
 
                 renderMainPrice(selectedVariant.price);
+
+                const detailMainImg = document.getElementById('productMainImage');
+                if (detailMainImg) {
+                    const targetImg = selectedVariant.image || product.image;
+                    if (targetImg && detailMainImg.src !== targetImg) {
+                        detailMainImg.src = targetImg;
+                    }
+                    detailMainImg.alt = `${product.name} - ${selectedVariant.name}`;
+                }
 
                 if (currentVariantLabel) {
                     currentVariantLabel.textContent = selectedVariant.name;
@@ -575,12 +601,23 @@
                     waActionBtn.style.flex = '1 1 100%';
                     waActionBtn.style.justifyContent = 'center';
                 }
-            } else if (addBagBtn) {
-                addBagBtn.addEventListener('click', () => {
-                    if (variantsList.length > 0 && !selectedVariant) {
-                        alert('Please choose a variant or size option before adding to bag.');
-                        return;
-                    }
+            } else {
+                if (waActionBtn && requiresSizeSelection) {
+                    waActionBtn.addEventListener('click', (e) => {
+                        if (!selectedVariant) {
+                            e.preventDefault();
+                            alert('Please select a pack size (30g, 93g, or 300g) before sending your WhatsApp order enquiry.');
+                            if (variantSection) variantSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        }
+                    });
+                }
+                if (addBagBtn) {
+                    addBagBtn.addEventListener('click', () => {
+                        if (variantsList.length > 0 && !selectedVariant) {
+                            alert('Please select a pack size before adding to bag.');
+                            if (variantSection) variantSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                            return;
+                        }
                     if (typeof window.addToCart === 'function') {
                         window.addToCart(product.id, 1, selectedVariant);
                     }
@@ -596,7 +633,8 @@
                         addBagBtn.innerHTML = origHtml;
                         addBagBtn.classList.remove('added-success');
                     }, 1500);
-                });
+                    });
+                }
             }
         })();
     </script>

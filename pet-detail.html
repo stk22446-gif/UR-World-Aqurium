@@ -9,13 +9,13 @@
         content="UR WORLD AQUARIUM & PET SHOP — Individual Pet Profile, Lineage, Health Records, Reservation and Care Accessories. Your One-Stop Destination for Pets & Pet Essentials." />
     <meta property="og:title" content="Pet Details &amp; Reservation | UR WORLD AQUARIUM &amp; PET SHOP" />
     <meta property="og:image"
-        content="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png" />
+        content="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp" />
     <title id="pageTitle">Individual Pet Detail &amp; Reservation | UR WORLD AQUARIUM &amp; PET SHOP</title>
 
-    <link rel="icon" type="image/png"
-        href="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png" />
+    <link rel="icon" type="image/webp"
+        href="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp" />
     <link rel="apple-touch-icon"
-        href="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png" />
+        href="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,7 +53,7 @@
     <header class="site-header" id="top">
         <a class="brand" href="index.html" aria-label="UR-WORLD-AQUARIUM Home">
             <img class="brand-logo"
-                src="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png"
+                src="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp"
                 alt="UR-WORLD-AQUARIUM Official Logo" width="46" height="46" />
             <span class="brand-text">
                 <span class="brand-name">UR-WORLD<span class="brand-accent">-AQUARIUM</span></span>
@@ -292,7 +292,7 @@
                 <div class="footer-col footer-col-brand">
                     <a class="brand footer-brand" href="index.html" aria-label="UR-WORLD-AQUARIUM Home">
                         <img class="brand-logo"
-                            src="https://res.cloudinary.com/dfzk4sfkw/image/upload/v1793463492/UR_World_Aquarium_Nature_Badge_wjfdet.png"
+                            src="https://res.cloudinary.com/vwvbtkfe/image/upload/v1797110787/ur_world_aquarium_logo.webp"
                             alt="UR-WORLD-AQUARIUM Official Logo" width="46" height="46" />
                         <span class="brand-text">
                             <span class="brand-name">UR-WORLD<span class="brand-accent">-AQUARIUM</span></span>
@@ -501,17 +501,32 @@
                     availableStages = ['Baby', 'Young', 'Adult'];
                 }
             } else if (pet.category === 'birds') {
-                if (Array.isArray(pet.variants) && pet.variants.length > 0) {
-                    const hasBaby = pet.variants.some(v => (v.id || '').toLowerCase().includes('baby') || (v.name || '').toLowerCase().includes('baby'));
-                    const hasYoung = pet.variants.some(v => (v.id || '').toLowerCase().includes('young') || (v.name || '').toLowerCase().includes('young'));
-                    const hasAdult = pet.variants.some(v => (v.id || '').toLowerCase().includes('adult') || (v.name || '').toLowerCase().includes('adult'));
-                    if (hasBaby) availableStages.push('Baby');
-                    if (hasYoung) availableStages.push('Young');
+                // Birds use ONLY Quantity Type (Single / Pair) and Age & Stage (Young / Adult) — no Gender or Baby pills
+                availableGenders = [];
+                if (Array.isArray(pet.ageOptions) && pet.ageOptions.length > 0) {
+                    availableStages = pet.ageOptions.filter(a => a === 'Young' || a === 'Adult');
+                } else if (pet.id === 'green-yellow-sun-conure') {
+                    availableStages = ['Young', 'Adult'];
+                } else if (Array.isArray(pet.variants) && pet.variants.length > 0) {
+                    const hasYoungOrBaby = pet.variants.some(v => {
+                        const key = ((v.id || '') + ' ' + (v.name || '')).toLowerCase();
+                        return key.includes('young') || key.includes('baby') || key.includes('chick');
+                    });
+                    const hasAdult = pet.variants.some(v => {
+                        const key = ((v.id || '') + ' ' + (v.name || '')).toLowerCase();
+                        return key.includes('adult') || key.includes('breeding');
+                    });
+                    if (hasYoungOrBaby) availableStages.push('Young');
                     if (hasAdult) availableStages.push('Adult');
                 }
-                if (availableStages.length === 0) {
-                    availableStages = ['Baby', 'Young', 'Adult'];
+                if (availableStages.length === 0 && pet.age) {
+                    const ageLower = pet.age.toLowerCase();
+                    if (ageLower.includes('young') || ageLower.includes('baby')) availableStages.push('Young');
+                    if (ageLower.includes('adult')) availableStages.push('Adult');
                 }
+            } else if (pet.id === 'mixed-shrimps') {
+                availableStages = [];
+                availableGenders = [];
             } else {
                 availableStages = pet.ageOptions || ['Standard'];
                 availableGenders = pet.genderOptions || ['Standard'];
@@ -522,16 +537,51 @@
             let selectedQuantityType = (pet.unit && pet.unit.toLowerCase().includes('pair')) ? 'Pair' : 'Single';
             if (pet.category === 'dogs') {
                 selectedQuantityType = 'Single';
+            } else if (pet.category === 'birds') {
+                if (Array.isArray(pet.quantityOptions) && pet.quantityOptions.length > 0) {
+                    availableQuantityTypes = pet.quantityOptions.slice();
+                    selectedQuantityType = availableQuantityTypes[0];
+                } else if (pet.id === 'green-yellow-sun-conure') {
+                    availableQuantityTypes = ['Single', 'Pair'];
+                    selectedQuantityType = 'Single';
+                } else if (pet.unit && pet.unit.toLowerCase().includes('pair')) {
+                    availableQuantityTypes = ['Pair'];
+                    selectedQuantityType = 'Pair';
+                } else {
+                    availableQuantityTypes = ['Single'];
+                    selectedQuantityType = 'Single';
+                }
             }
 
-            let selectedGender = availableGenders[0] || 'Male';
-            let selectedStage = availableStages[0] || 'Baby';
+            let selectedGender = (pet.category === 'birds' || pet.id === 'mixed-shrimps') ? '' : (availableGenders[0] || 'Male');
+            let selectedStage = (pet.category === 'birds' || pet.id === 'mixed-shrimps') ? (availableStages[0] || '') : (availableStages[0] || 'Baby');
 
             // Find matching variant if exists
             let selectedVariant = null;
             function findMatchingVariant() {
                 if (!Array.isArray(pet.variants) || pet.variants.length === 0) return null;
+                if (pet.id === 'mixed-shrimps') return null; // Require explicit variety selection
                 const stageLower = (selectedStage || '').toLowerCase();
+                if (pet.category === 'birds') {
+                    if (pet.id === 'green-yellow-sun-conure') {
+                        const targetId = (stageLower === 'adult' || selectedQuantityType === 'Pair') ? 'breeding-pair' : 'hand-feeding-chicks';
+                        return pet.variants.find(v => v.id === targetId) || pet.variants[0];
+                    }
+                    if (stageLower === 'young') {
+                        const found = pet.variants.find(v => {
+                            const k = ((v.id || '') + ' ' + (v.name || '')).toLowerCase();
+                            return k.includes('young') || k.includes('baby') || k.includes('chick');
+                        });
+                        if (found) return found;
+                    } else if (stageLower === 'adult') {
+                        const found = pet.variants.find(v => {
+                            const k = ((v.id || '') + ' ' + (v.name || '')).toLowerCase();
+                            return k.includes('adult') || k.includes('breeding');
+                        });
+                        if (found) return found;
+                    }
+                    return pet.variants.find(v => v.default) || pet.variants[0];
+                }
                 const targetKey = stageLower === 'kitten' ? 'baby' : stageLower;
                 const found = pet.variants.find(v => {
                     const vId = (v.id || '').toLowerCase();
@@ -546,6 +596,9 @@
             function calculateCurrentPrice() {
                 if (isEnquiry) return 0;
                 let basePrice = selectedVariant ? selectedVariant.price : pet.price;
+                if (pet.category === 'birds') {
+                    return basePrice;
+                }
                 const isBasePair = (pet.unit && pet.unit.toLowerCase().includes('pair'));
 
                 if (isBasePair) {
@@ -633,6 +686,11 @@
 
             function renderAgeStagePills() {
                 if (!ageStageContainer) return;
+                if (availableGenders.length === 0 && availableStages.length === 0) {
+                    if (ageStageGroup) ageStageGroup.style.display = 'none';
+                    return;
+                }
+                if (ageStageGroup) ageStageGroup.style.display = 'block';
                 let html = '';
 
                 // Gender chips (Male / Female)
@@ -662,6 +720,10 @@
                             selectedGender = val;
                         } else if (type === 'stage') {
                             selectedStage = val;
+                            if (pet.id === 'green-yellow-sun-conure') {
+                                selectedQuantityType = (val === 'Adult') ? 'Pair' : 'Single';
+                                renderQuantityTypePills();
+                            }
                             selectedVariant = findMatchingVariant();
                         }
                         renderAgeStagePills();
@@ -690,6 +752,11 @@
                 qtyTypeContainer.querySelectorAll('.pet-option-pill').forEach(btn => {
                     btn.addEventListener('click', function() {
                         selectedQuantityType = btn.dataset.qtyType;
+                        if (pet.id === 'green-yellow-sun-conure') {
+                            selectedStage = (selectedQuantityType === 'Pair') ? 'Adult' : 'Young';
+                            selectedVariant = findMatchingVariant();
+                            renderAgeStagePills();
+                        }
                         renderQuantityTypePills();
                         updatePricingDisplay();
                         updateWhatsAppMessage();
@@ -698,21 +765,34 @@
             }
             renderQuantityTypePills();
 
-            // 8. Extra Color/Strain Variants (e.g. Lovebirds Color Strains)
+            // 8. Extra Color/Strain Variants (e.g. Lovebirds Color Strains & Mixed Shrimps Varieties)
             const variantGroup = document.getElementById('variantSelectionGroup');
             const variantContainer = document.getElementById('variantPillContainer');
-            const isColorStrainPet = Array.isArray(pet.variants) && pet.variants.some(v => {
+            const variantLabel = document.getElementById('variantSelectionLabel');
+            const requiresVarietySelection = (pet.id === 'mixed-shrimps');
+            const isColorStrainPet = requiresVarietySelection || (Array.isArray(pet.variants) && pet.variants.some(v => {
                 const id = (v.id || '').toLowerCase();
                 return id.includes('green') || id.includes('blue') || id.includes('yellow') || id.includes('red');
-            });
+            }));
+
+            function updateVariantLabel() {
+                if (!variantLabel) return;
+                if (requiresVarietySelection) {
+                    variantLabel.innerHTML = selectedVariant
+                        ? `SELECT VARIETY <span class="verified-tag">&#10003; ${selectedVariant.name}</span>`
+                        : `SELECT VARIETY <span class="verified-tag" style="color:#f59e0b; border-color:rgba(245,158,11,0.4);">Required</span>`;
+                }
+            }
 
             if (isColorStrainPet && variantGroup && variantContainer) {
                 variantGroup.style.display = 'block';
+                updateVariantLabel();
                 variantContainer.innerHTML = pet.variants.map((v) => {
                     const isActive = selectedVariant && String(selectedVariant.id) === String(v.id);
+                    const priceSuffix = (v.isEnquiry || !v.price) ? '' : ` &bull; ₹${Number(v.price).toLocaleString('en-IN')}`;
                     return `
                         <button type="button" class="pet-option-pill ${isActive ? 'active' : ''}" data-variant-id="${v.id}">
-                            ${v.name} &bull; ₹${Number(v.price).toLocaleString('en-IN')}
+                            ${v.name}${priceSuffix}
                         </button>
                     `;
                 }).join('');
@@ -725,6 +805,7 @@
                             selectedVariant = found;
                             variantContainer.querySelectorAll('.pet-option-pill').forEach(b => b.classList.remove('active'));
                             btn.classList.add('active');
+                            updateVariantLabel();
                             updatePricingDisplay();
                             updateWhatsAppMessage();
                         }
@@ -754,10 +835,15 @@
                     message += `• Category: ${categoryMeta.name}\n`;
                 }
                 if (selectedVariant && selectedVariant.name && isColorStrainPet) {
-                    message += `• Selected Color / Strain: ${selectedVariant.name}\n`;
+                    const labelKey = requiresVarietySelection ? 'Selected Variety' : 'Selected Color / Strain';
+                    message += `• ${labelKey}: ${selectedVariant.name}\n`;
                 }
-                message += `• Selected Gender: ${selectedGender}\n`;
-                message += `• Current Age & Stage: ${selectedStage}\n`;
+                if (selectedGender) {
+                    message += `• Selected Gender: ${selectedGender}\n`;
+                }
+                if (selectedStage) {
+                    message += `• Current Age & Stage: ${selectedStage}\n`;
+                }
                 message += `• Quantity Type: ${selectedQuantityType}\n`;
 
                 if (isEnquiry) {
@@ -772,9 +858,24 @@
             }
             updateWhatsAppMessage();
 
+            if (btnWhatsApp) {
+                btnWhatsApp.addEventListener('click', function(e) {
+                    if (requiresVarietySelection && !selectedVariant) {
+                        e.preventDefault();
+                        alert('Please select a shrimp variety (Black, Yellow, Cherry, Red, Orange, or White) before sending a WhatsApp enquiry.');
+                        if (variantGroup) variantGroup.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }
+                });
+            }
+
             // 11. Add to Bag (Only for priced items)
             if (btnAddToBag) {
                 btnAddToBag.addEventListener('click', function() {
+                    if (requiresVarietySelection && !selectedVariant) {
+                        alert('Please select a variety before adding to your bag.');
+                        if (variantGroup) variantGroup.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        return;
+                    }
                     if (isEnquiry) {
                         alert('This companion is available via WhatsApp enquiry. Please click "ENQUIRE ON WHATSAPP" to check availability and pricing.');
                         return;
@@ -782,11 +883,20 @@
                     if (typeof window.addLiveAnimalToCart === 'function') {
                         const currentPrice = calculateCurrentPrice();
                         const depositVal = pet.reservationDeposit || Math.round(currentPrice * 0.2) || 1000;
-                        const variantText = `${selectedStage} • ${selectedGender} • ${selectedQuantityType}`;
+                        const strainPart = (isColorStrainPet && selectedVariant && selectedVariant.name) ? selectedVariant.name : '';
+                        const variantText = pet.category === 'birds'
+                            ? [selectedQuantityType, selectedStage, strainPart].filter(Boolean).join(' • ')
+                            : `${selectedStage} • ${selectedGender} • ${selectedQuantityType}`;
+                        const cartItemId = pet.category === 'birds'
+                            ? `live_${pet.id}_${selectedQuantityType.toLowerCase()}_${(selectedStage || 'std').toLowerCase()}${strainPart ? '_' + selectedVariant.id : ''}`
+                            : `live_${pet.id}_${selectedStage.toLowerCase()}_${selectedGender.toLowerCase()}_${selectedQuantityType.toLowerCase()}`;
+                        const cartItemName = pet.category === 'birds'
+                            ? `${pet.name} (${variantText})`
+                            : `${pet.name} (${selectedStage} • ${selectedQuantityType})`;
                         window.addLiveAnimalToCart({
-                            id: `live_${pet.id}_${selectedStage.toLowerCase()}_${selectedGender.toLowerCase()}_${selectedQuantityType.toLowerCase()}`,
+                            id: cartItemId,
                             petId: pet.id,
-                            name: `${pet.name} (${selectedStage} • ${selectedQuantityType})`,
+                            name: cartItemName,
                             breed: pet.breed,
                             category: pet.category,
                             gender: selectedGender,
