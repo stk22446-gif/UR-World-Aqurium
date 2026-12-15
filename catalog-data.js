@@ -5190,39 +5190,47 @@
     // ==========================================
     // BIRD FOOD
     // ==========================================
-    // --- Hand-feeding Formula (Petlife) ---
-    "petlife_hand_feeding_formula": {
-      "id": "petlife_hand_feeding_formula",
-      "name": "Petlife Hand-feeding Formula",
+    // --- Hand Feeding Formula (Petslife) ---
+    "petslife_hand_feeding_formula_regular": {
+      "id": "petslife_hand_feeding_formula_regular",
+      "name": "Petslife Hand Feeding Formula (Regular)",
       "price": 0,
       "isEnquiry": true,
       "priceDisplay": "Enquire for Price",
       "category": "birds",
       "categoryName": "Bird Food",
       "filterCategory": "bird-food",
-      "subcategory": "Specialized Bird Food",
-      "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80",
-      "gallery": [
-        "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
-      ],
-      "desc": "Petlife premium hand-feeding baby bird formula enriched with probiotics, digestive enzymes, and essential fatty acids for optimal chick development.",
-      "variant": "Hand-feeding Formula",
+      "subcategory": "Hand Feeding Formula",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363478/petslife_hand_feeding_formula_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: General baby birds, medium/large parrots, & breeders.",
       "variants": [
-        {
-          "id": "standard",
-          "name": "Hand-feeding Formula",
-          "price": 0,
-          "isEnquiry": true,
-          "default": true
-        }
-      ],
-      "features": [
-        "Complete nutritional formula for rearing baby parrots, conures, and songbirds",
-        "Fortified with prebiotics and digestive enzymes for optimal crop health",
-        "Smooth consistency that mixes easily with warm water",
-        "Pricing: Enquire for Price • WhatsApp confirmation"
+        { "id": "50-g", "name": "50 g", "price": 0, "isEnquiry": true },
+        { "id": "250-g", "name": "250 g", "price": 0, "isEnquiry": true },
+        { "id": "500-g", "name": "500 g", "price": 0, "isEnquiry": true }
       ]
     },
+    "petslife_mini_hand_feeding_formula": {
+      "id": "petslife_mini_hand_feeding_formula",
+      "name": "Petslife Mini Hand Feeding Formula",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "birds",
+      "categoryName": "Bird Food",
+      "filterCategory": "bird-food",
+      "subcategory": "Hand Feeding Formula",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363373/petslife_mini_hand_feeding_formula_50g.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Small baby birds (budgies, finches, cockatiels, conures).",
+      "variants": [
+        { "id": "50-g", "name": "50 g", "price": 0, "isEnquiry": true },
+        { "id": "180-g", "name": "180 g", "price": 0, "isEnquiry": true }
+      ]
+    },
+
 
     // --- Bird Seeds (Seeds, Sunflower, Foxtail & Mixed Seeds) ---
     "bird_food_seeds": {
@@ -5235,9 +5243,9 @@
       "categoryName": "Bird Food",
       "filterCategory": "bird-food",
       "subcategory": "Seeds",
-      "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363147/bird_food_seeds_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363478/petslife_hand_feeding_formula_product_display.webp"
       ],
       "desc": "Natural clean bird seed grains providing wholesome daily energy, carbohydrates, and essential minerals for pet and aviary birds.",
       "variant": "Standard Pack",
@@ -5267,9 +5275,9 @@
       "categoryName": "Bird Food",
       "filterCategory": "bird-food",
       "subcategory": "Seeds",
-      "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363127/bird_food_sunflower_seeds.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363373/petslife_mini_hand_feeding_formula_50g.webp"
       ],
       "desc": "Selected plump striped sunflower seeds rich in healthy oils, protein, and dietary fats for medium to large parrots and conures.",
       "variant": "Standard Pack",
@@ -5299,9 +5307,9 @@
       "categoryName": "Bird Food",
       "filterCategory": "bird-food",
       "subcategory": "Seeds",
-      "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363561/bird_food_foxtail_seeds_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363147/bird_food_seeds_product_display.webp"
       ],
       "desc": "Clean golden foxtail millet seeds (Kangni) — the undisputed staple daily diet for budgerigars, finches, lovebirds, and cockatiels.",
       "variant": "Standard Pack",
@@ -5331,9 +5339,9 @@
       "categoryName": "Bird Food",
       "filterCategory": "bird-food",
       "subcategory": "Seeds",
-      "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363510/bird_food_mixed_seeds.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363127/bird_food_sunflower_seeds.webp"
       ],
       "desc": "Multi-grain fortified bird seed blend combining yellow millets, red millets, canary seeds, and safflower for comprehensive avian nutrition.",
       "variant": "Standard Pack",
@@ -5358,9 +5366,9 @@
     // DOG FOOD
     // ==========================================
     // --- Dry Dog Food Brands (Drools, Purepet, Pedigree) ---
-    "drools_dog_food": {
-      "id": "drools_dog_food",
-      "name": "Drools Dog Food",
+    "drools_chicken_egg_adult_dog_dry_food": {
+      "id": "drools_chicken_egg_adult_dog_dry_food",
+      "name": "Drools Chicken and Egg Adult Dog Dry Food",
       "price": 0,
       "isEnquiry": true,
       "priceDisplay": "Enquire for Price",
@@ -5368,31 +5376,125 @@
       "categoryName": "Dog Food",
       "filterCategory": "dog-food",
       "subcategory": "Drools",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
-      "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
-      ],
-      "desc": "Drools veterinarian-approved balanced nutrition dry dog food formulated with real chicken, wholesome grains, and vital antioxidants for strong muscle and bone development.",
-      "variant": "Standard",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797343877/drools_chicken_egg_adult_dog_food_pack_sizes_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Everyday all-breed adult staple.",
       "variants": [
-        {
-          "id": "standard",
-          "name": "Standard Pack",
-          "price": 0,
-          "isEnquiry": true,
-          "default": true
-        }
-      ],
-      "features": [
-        "Real chicken protein formula supporting lean muscle mass",
-        "Enriched with Omega-3 & 6 fatty acids for a lustrous coat",
-        "Pricing: Enquire for Price • Available in multiple pack sizes",
-        "Complete balanced daily diet for all dog breeds"
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "5-kg", "name": "5 kg", "price": 0, "isEnquiry": true },
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true },
+        { "id": "12-kg", "name": "12 kg", "price": 0, "isEnquiry": true },
+        { "id": "15-kg", "name": "15 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
       ]
     },
-    "purepet_dog_food": {
-      "id": "purepet_dog_food",
-      "name": "Purepet Dog Food",
+    "drools_chicken_egg_puppy_dog_dry_food": {
+      "id": "drools_chicken_egg_puppy_dog_dry_food",
+      "name": "Drools Chicken and Egg Puppy Dog Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Drools",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797343924/drools_chicken_egg_puppy_dry_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Everyday all-breed puppy growth.",
+      "variants": [
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "5-kg", "name": "5 kg", "price": 0, "isEnquiry": true },
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "drools_puppy_starter_dry_dog_food": {
+      "id": "drools_puppy_starter_dry_dog_food",
+      "name": "Drools Puppy Starter Dry Dog Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Drools",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797344728/drools_puppy_starter_dry_dog_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Weaning pups (3 weeks–3 months) and nursing mothers.",
+      "variants": [
+        { "id": "1-kg", "name": "1 kg", "price": 0, "isEnquiry": true },
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "drools_100_vegetarian_all_life_stages_dog_dry_food": {
+      "id": "drools_100_vegetarian_all_life_stages_dog_dry_food",
+      "name": "Drools 100% Vegetarian All Life Stages Dog Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Drools",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797344731/drools_100_vegetarian_all_life_stages.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Vegetarian households (puppies & adults).",
+      "variants": [
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "5-kg", "name": "5 kg", "price": 0, "isEnquiry": true },
+        { "id": "6-kg", "name": "6 kg (2 × 3 kg)", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "drools_optimum_performance_adult_dog_dry_food": {
+      "id": "drools_optimum_performance_adult_dog_dry_food",
+      "name": "Drools Optimum Performance Adult Dog Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Drools",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797352454/drools_optimum_performance_adult_dog_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Budget bulk buyers, shelters, and multi-dog homes.",
+      "variants": [
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "drools_fish_rice_adult_dog_dry_food": {
+      "id": "drools_fish_rice_adult_dog_dry_food",
+      "name": "Drools Fish and Rice Adult Dog Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Drools",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797352467/drools_fish_rice_adult_dog_dry_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Fish-preferring and sensitive-stomach adult dogs.",
+      "variants": [
+        { "id": "1-kg", "name": "1 kg", "price": 0, "isEnquiry": true },
+        { "id": "2.8-kg", "name": "2.8 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "purepet_chicken_vegetable_adult_dry_food": {
+      "id": "purepet_chicken_vegetable_adult_dry_food",
+      "name": "Purepet Chicken and Vegetable Adult Dry Food",
       "price": 0,
       "isEnquiry": true,
       "priceDisplay": "Enquire for Price",
@@ -5400,31 +5502,85 @@
       "categoryName": "Dog Food",
       "filterCategory": "dog-food",
       "subcategory": "Purepet",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
-      "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
-      ],
-      "desc": "Purepet complete daily nutrition dog food formulated with quality protein, prebiotics for easy digestion, and essential minerals for everyday vitality.",
-      "variant": "Standard",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797352966/purepet_chicken_vegetable_adult_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: High-volume everyday adult staple.",
       "variants": [
-        {
-          "id": "standard",
-          "name": "Standard Pack",
-          "price": 0,
-          "isEnquiry": true,
-          "default": true
-        }
-      ],
-      "features": [
-        "Economical high-palatability daily nutrition for dogs",
-        "Contains prebiotics and probiotics for optimal intestinal health",
-        "Pricing: Enquire for Price • Available in multiple pack sizes",
-        "Fortified with essential vitamins and calcium for strong teeth"
+        { "id": "1-kg", "name": "1 kg", "price": 0, "isEnquiry": true },
+        { "id": "2.8-kg", "name": "2.8 kg", "price": 0, "isEnquiry": true },
+        { "id": "7-kg", "name": "7 kg", "price": 0, "isEnquiry": true },
+        { "id": "7.5-kg", "name": "7.5 kg", "price": 0, "isEnquiry": true },
+        { "id": "9-kg", "name": "9 kg", "price": 0, "isEnquiry": true },
+        { "id": "15-kg", "name": "15 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
       ]
     },
-    "pedigree_dog_food": {
-      "id": "pedigree_dog_food",
-      "name": "Pedigree Dog Food",
+    "purepet_chicken_vegetable_puppy_dry_food": {
+      "id": "purepet_chicken_vegetable_puppy_dry_food",
+      "name": "Purepet Chicken and Vegetable Puppy Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Purepet",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797353590/purepet_chicken_vegetable_puppy_dry_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Everyday all-breed puppy growth.",
+      "variants": [
+        { "id": "1-kg", "name": "1 kg", "price": 0, "isEnquiry": true },
+        { "id": "2.8-kg", "name": "2.8 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "purepet_smoked_chicken_adult_dry_dog_food": {
+      "id": "purepet_smoked_chicken_adult_dry_dog_food",
+      "name": "Purepet Smoked Chicken Adult Dry Dog Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Purepet",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797353461/purepet_smoked_chicken_adult_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Adult dogs preferring smoked flavour.",
+      "variants": [
+        { "id": "1.1-kg", "name": "1.1 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "17.25-kg", "name": "17.25 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "purepet_meat_rice_adult_dry_dog_food": {
+      "id": "purepet_meat_rice_adult_dry_dog_food",
+      "name": "Purepet Meat and Rice Adult Dry Dog Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Purepet",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797353458/purepet_meat_rice_adult_dog_dry_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Adult dogs preferring meat-and-grain blends.",
+      "variants": [
+        { "id": "2.8-kg", "name": "2.8 kg", "price": 0, "isEnquiry": true },
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "pedigree_chicken_vegetables_adult_dry_food": {
+      "id": "pedigree_chicken_vegetables_adult_dry_food",
+      "name": "Pedigree Chicken and Vegetables Adult Dry Food",
       "price": 0,
       "isEnquiry": true,
       "priceDisplay": "Enquire for Price",
@@ -5432,36 +5588,158 @@
       "categoryName": "Dog Food",
       "filterCategory": "dog-food",
       "subcategory": "Pedigree",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
-      "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
-      ],
-      "desc": "Pedigree 100% complete and balanced canine nutrition formulated with 37 essential nutrients, zinc, and vitamin E to build strong immunity and healthy digestion.",
-      "variant": "Standard",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797353902/pedigree_chicken_vegetables_adult_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: High-volume everyday all-breed adult staple.",
       "variants": [
-        {
-          "id": "standard",
-          "name": "Standard Pack",
-          "price": 0,
-          "isEnquiry": true,
-          "default": true
-        }
-      ],
-      "features": [
-        "Proven 5 Signs of Good Health from Pedigree nutrition",
-        "Special kibble design promotes dental hygiene and cleans teeth",
-        "Pricing: Enquire for Price • Available in puppy & adult sizes",
-        "Trusted canine food brand worldwide"
+        { "id": "1-kg", "name": "1 kg", "price": 0, "isEnquiry": true },
+        { "id": "2.8-kg", "name": "2.8 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "5.5-kg", "name": "5.5 kg", "price": 0, "isEnquiry": true },
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true },
+        { "id": "15-kg", "name": "15 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
       ]
     },
+    "pedigree_chicken_milk_puppy_dry_food": {
+      "id": "pedigree_chicken_milk_puppy_dry_food",
+      "name": "Pedigree Chicken and Milk Puppy Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Pedigree",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797353916/pedigree_chicken_milk_puppy_dry_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Everyday all-breed puppy growth.",
+      "variants": [
+        { "id": "1-kg", "name": "1 kg", "price": 0, "isEnquiry": true },
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "2.8-kg", "name": "2.8 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "5.5-kg", "name": "5.5 kg", "price": 0, "isEnquiry": true },
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true },
+        { "id": "15-kg", "name": "15 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "pedigree_meat_rice_adult_dry_food": {
+      "id": "pedigree_meat_rice_adult_dry_food",
+      "name": "Pedigree Meat and Rice Adult Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Pedigree",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797354069/pedigree_meat_rice_adult_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Adult dogs preferring meat-and-rice blends.",
+      "variants": [
+        { "id": "1-kg", "name": "1 kg", "price": 0, "isEnquiry": true },
+        { "id": "2.8-kg", "name": "2.8 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "pedigree_100_vegetarian_adult_puppy_dry_food": {
+      "id": "pedigree_100_vegetarian_adult_puppy_dry_food",
+      "name": "Pedigree 100% Vegetarian Adult & Puppy Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Pedigree",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797354034/pedigree_100_vegetarian_adult_puppy_dry_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Vegetarian households (puppies & adults).",
+      "variants": [
+        { "id": "1-kg", "name": "1 kg", "price": 0, "isEnquiry": true },
+        { "id": "2.8-kg", "name": "2.8 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "pedigree_pro_adult_small_breed_dry_food": {
+      "id": "pedigree_pro_adult_small_breed_dry_food",
+      "name": "Pedigree PRO Adult Small Breed Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Pedigree",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797354208/pedigree_pro_adult_small_breed_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Small-breed adult dogs (9 months onwards).",
+      "variants": [
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "pedigree_pro_active_adult_large_breed_dry_food": {
+      "id": "pedigree_pro_active_adult_large_breed_dry_food",
+      "name": "Pedigree PRO Active Adult Large Breed Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Pedigree",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797354184/pedigree_pro_active_adult_large_breed.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Large-breed adult dogs (18 months onwards).",
+      "variants": [
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true },
+        { "id": "15-kg", "name": "15 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "pedigree_pro_large_breed_puppy_dry_food": {
+      "id": "pedigree_pro_large_breed_puppy_dry_food",
+      "name": "Pedigree PRO Large Breed Puppy Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "dogs",
+      "categoryName": "Dog Food",
+      "filterCategory": "dog-food",
+      "subcategory": "Pedigree",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797354381/pedigree_pro_large_breed_puppy_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Large-breed puppies (3–18 months).",
+      "variants": [
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "10-kg", "name": "10 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+
 
     // ==========================================
     // CAT FOOD
     // ==========================================
     // --- Cat Food Brands (Drools, Whiskas, Me-O) ---
-    "drools_cat_food": {
-      "id": "drools_cat_food",
-      "name": "Drools Cat Food",
+    "drools_ocean_fish_adult_cat_dry_food": {
+      "id": "drools_ocean_fish_adult_cat_dry_food",
+      "name": "Drools Ocean Fish Adult Cat Dry Food",
       "price": 0,
       "isEnquiry": true,
       "priceDisplay": "Enquire for Price",
@@ -5469,63 +5747,345 @@
       "categoryName": "Cat Food",
       "filterCategory": "cat-food",
       "subcategory": "Drools",
-      "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
-      "gallery": [
-        "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
-      ],
-      "desc": "Drools premium cat food enriched with ocean fish, taurine for healthy vision and heart, and natural fiber blends to prevent hairball formation.",
-      "variant": "Standard",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797358250/drools_ocean_fish_adult_cat_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: High-volume everyday adult cat staple.",
       "variants": [
-        {
-          "id": "standard",
-          "name": "Standard Pack",
-          "price": 0,
-          "isEnquiry": true,
-          "default": true
-        }
-      ],
-      "features": [
-        "Contains organic minerals and taurine for sharp feline eyesight",
-        "Formulated with natural prebiotics for urinary tract health",
-        "Pricing: Enquire for Price • Available in kitten & adult formulas",
-        "Irresistible ocean fish flavour loved by picky cats"
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "5-kg", "name": "5 kg", "price": 0, "isEnquiry": true },
+        { "id": "7-kg", "name": "7 kg", "price": 0, "isEnquiry": true },
+        { "id": "14-kg", "name": "14 kg (2 × 7 kg)", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
       ]
     },
-    "whiskas_cat_food": {
-      "id": "whiskas_cat_food",
-      "name": "Whiskas Cat Food",
+    "drools_tuna_salmon_adult_cat_dry_food": {
+      "id": "drools_tuna_salmon_adult_cat_dry_food",
+      "name": "Drools Tuna & Salmon Adult Cat Dry Food",
       "price": 0,
       "isEnquiry": true,
       "priceDisplay": "Enquire for Price",
       "category": "cats",
       "categoryName": "Cat Food",
       "filterCategory": "cat-food",
-      "subcategory": "Whiskas",
-      "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
-      "gallery": [
-        "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
-      ],
-      "desc": "Whiskas delicious complete feline nutrition with crunchy pockets stuffed with real poultry or fish centers for active, curious, and playful cats.",
-      "variant": "Standard",
+      "subcategory": "Drools",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797358266/drools_tuna_salmon_adult_cat_dry_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Adult cats preferring tuna and salmon.",
       "variants": [
-        {
-          "id": "standard",
-          "name": "Standard Pack",
-          "price": 0,
-          "isEnquiry": true,
-          "default": true
-        }
-      ],
-      "features": [
-        "Signature crunchy kibble with soft delectable meat center pockets",
-        "Enriched with zinc, omega-6, and vitamin A for shiny feline coat",
-        "Pricing: Enquire for Price • Available in wet pouches and dry food",
-        "Original brand-certified Whiskas nutrition"
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "7-kg", "name": "7 kg", "price": 0, "isEnquiry": true }
       ]
     },
-    "me_o_cat_food": {
-      "id": "me_o_cat_food",
-      "name": "Me-O Cat Food",
+    "drools_real_chicken_mackerel_adult_cat_dry_food": {
+      "id": "drools_real_chicken_mackerel_adult_cat_dry_food",
+      "name": "Drools Real Chicken / Mackerel Adult Cat Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Drools",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797358445/drools_real_chicken_mackerel_adult_cat_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Adult cats preferring poultry or mackerel.",
+      "variants": [
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "drools_ocean_fish_kitten_dry_cat_food": {
+      "id": "drools_ocean_fish_kitten_dry_cat_food",
+      "name": "Drools Ocean Fish Kitten Dry Cat Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Drools",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797358396/drools_ocean_fish_kitten_dry_cat_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Everyday kitten growth (1–12 months).",
+      "variants": [
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "7-kg", "name": "7 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "drools_mackerel_real_chicken_kitten_dry_cat_food": {
+      "id": "drools_mackerel_real_chicken_kitten_dry_cat_food",
+      "name": "Drools Mackerel / Real Chicken Kitten Dry Cat Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Drools",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797358492/drools_mackerel_real_chicken_kitten_dry_cat_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Kittens preferring mackerel or chicken.",
+      "variants": [
+        { "id": "1-kg", "name": "1 kg", "price": 0, "isEnquiry": true },
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "whiskas_adult_gravy_jelly_1_plus": {
+      "id": "whiskas_adult_gravy_jelly_1_plus",
+      "name": "Whiskas Adult Gravy & Jelly (1+ Years)",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Whiskas Wet Food",
+      "requiresFlavourSelection": true,
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797360270/whiskas_kitten_gravy_jelly.webp",
+      "gallery": [],
+      "desc": "Whiskas Adult Gravy & Jelly (1+ Years) wet cat food.",
+      "flavours": [
+        "Chicken in Gravy",
+        "Tuna in Jelly",
+        "Salmon in Gravy",
+        "Mackerel"
+      ],
+      "variants": [
+        { "id": "80-g", "name": "80 g (Single Pouch)", "price": 0, "isEnquiry": true },
+        { "id": "85-g", "name": "85 g (Single Pouch)", "price": 0, "isEnquiry": true },
+        { "id": "12-pack", "name": "12-pack (960 g–1.02 kg)", "price": 0, "isEnquiry": true },
+        { "id": "24-pack", "name": "24-pack", "price": 0, "isEnquiry": true },
+        { "id": "48-pack", "name": "48-pack", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "whiskas_kitten_gravy_jelly_2_12_months": {
+      "id": "whiskas_kitten_gravy_jelly_2_12_months",
+      "name": "Whiskas Kitten Gravy & Jelly (2–12 Months)",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Whiskas Wet Food",
+      "requiresFlavourSelection": true,
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797360417/whiskas_adult_gravy_jelly_product_display.webp",
+      "gallery": [],
+      "desc": "Whiskas Kitten Gravy & Jelly (2–12 Months) wet cat food.",
+      "flavours": [
+        "Chicken in Gravy",
+        "Tuna in Jelly",
+        "Mackerel in Jelly"
+      ],
+      "variants": [
+        { "id": "80-g", "name": "80 g (Single Pouch)", "price": 0, "isEnquiry": true },
+        { "id": "85-g", "name": "85 g (Single Pouch)", "price": 0, "isEnquiry": true },
+        { "id": "12-pack", "name": "12-pack", "price": 0, "isEnquiry": true },
+        { "id": "14-pack", "name": "14-pack (1.12 kg)", "price": 0, "isEnquiry": true },
+        { "id": "28-pack", "name": "28-pack (2.24 kg)", "price": 0, "isEnquiry": true },
+        { "id": "48-pack", "name": "48-pack", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "whiskas_tasty_mix_adult_kitten": {
+      "id": "whiskas_tasty_mix_adult_kitten",
+      "name": "Whiskas Tasty Mix (Adult & Kitten)",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Whiskas Wet Food",
+      "requiresFlavourSelection": true,
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797360437/whiskas_tasty_mix_adult_kitten_product_display.webp",
+      "gallery": [],
+      "desc": "Whiskas Tasty Mix (Adult & Kitten) wet cat food.",
+      "flavours": [
+        "Chicken Tuna Carrot",
+        "Salmon Wakame Seaweed",
+        "Seafood Cocktail",
+        "Kitten Sweet Potato"
+      ],
+      "variants": [
+        { "id": "70-g", "name": "70 g (Single Pouch)", "price": 0, "isEnquiry": true },
+        { "id": "12-pack", "name": "12-pack (840 g)", "price": 0, "isEnquiry": true },
+        { "id": "14-pack", "name": "14-pack (980 g)", "price": 0, "isEnquiry": true },
+        { "id": "24-pack", "name": "24-pack", "price": 0, "isEnquiry": true },
+        { "id": "28-pack", "name": "28-pack", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "whiskas_ocean_fish_adult_cat_dry_food": {
+      "id": "whiskas_ocean_fish_adult_cat_dry_food",
+      "name": "Whiskas Ocean Fish Adult Cat Dry Food (1+ Years)",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Whiskas Dry Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797359331/whiskas_ocean_fish_adult_cat_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: High-volume everyday adult cat staple.",
+      "variants": [
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "7-kg", "name": "7 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "whiskas_tuna_adult_cat_dry_food": {
+      "id": "whiskas_tuna_adult_cat_dry_food",
+      "name": "Whiskas Tuna Adult Cat Dry Food (1+ Years)",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Whiskas Dry Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797358654/whiskas_tuna_adult_cat_dry_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Adult cats preferring tuna flavour.",
+      "variants": [
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "7-kg", "name": "7 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "whiskas_mackerel_adult_cat_dry_food": {
+      "id": "whiskas_mackerel_adult_cat_dry_food",
+      "name": "Whiskas Mackerel Adult Cat Dry Food (1+ Years)",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Whiskas Dry Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797359502/whiskas_mackerel_adult_cat_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Adult cats preferring mackerel flavour.",
+      "variants": [
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "7-kg", "name": "7 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "whiskas_chicken_adult_cat_dry_food": {
+      "id": "whiskas_chicken_adult_cat_dry_food",
+      "name": "Whiskas Chicken Adult Cat Dry Food (1+ Years)",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Whiskas Dry Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797362412/whiskas_chicken_adult_cat_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Adult cats preferring poultry flavour.",
+      "variants": [
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "whiskas_persian_adult_cat_dry_food": {
+      "id": "whiskas_persian_adult_cat_dry_food",
+      "name": "Whiskas Persian Adult Cat Dry Food (1+ Years)",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Whiskas Dry Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797359732/whiskas_persian_adult_cat_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Long-haired and Persian adult cats (hairball control).",
+      "variants": [
+        { "id": "1.1-kg", "name": "1.1 kg", "price": 0, "isEnquiry": true },
+        { "id": "2.8-kg", "name": "2.8 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "whiskas_ocean_fish_kitten_dry_cat_food": {
+      "id": "whiskas_ocean_fish_kitten_dry_cat_food",
+      "name": "Whiskas Ocean Fish Kitten Dry Cat Food (2–12 Months)",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Whiskas Dry Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797359709/whiskas_ocean_fish_kitten_dry_cat_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Everyday kitten growth and nursing mother cats.",
+      "variants": [
+        { "id": "1.1-kg", "name": "1.1 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "6.5-kg", "name": "6.5 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "whiskas_mackerel_kitten_dry_cat_food": {
+      "id": "whiskas_mackerel_kitten_dry_cat_food",
+      "name": "Whiskas Mackerel Kitten Dry Cat Food (2–12 Months)",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Whiskas Dry Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797359889/whiskas_mackerel_kitten_dry_cat_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Kittens preferring mackerel flavour.",
+      "variants": [
+        { "id": "1.1-kg", "name": "1.1 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "whiskas_persian_kitten_dry_cat_food": {
+      "id": "whiskas_persian_kitten_dry_cat_food",
+      "name": "Whiskas Persian Kitten Dry Cat Food (2–12 Months)",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Whiskas Dry Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797359958/whiskas_persian_kitten_dry_cat_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Long-haired and Persian kittens (2–12 months).",
+      "variants": [
+        { "id": "1.1-kg", "name": "1.1 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "me_o_tuna_adult_cat_dry_food": {
+      "id": "me_o_tuna_adult_cat_dry_food",
+      "name": "Me-O Tuna Adult Cat Dry Food",
       "price": 0,
       "isEnquiry": true,
       "priceDisplay": "Enquire for Price",
@@ -5533,28 +6093,138 @@
       "categoryName": "Cat Food",
       "filterCategory": "cat-food",
       "subcategory": "Me-O",
-      "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
-      "gallery": [
-        "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
-      ],
-      "desc": "Me-O highly nutritious cat food featuring low sodium formula to protect kidney health, fortified with vitamin C and calcium for strong feline bone structure.",
-      "variant": "Standard",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797360602/meo_tuna_adult_cat_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: High-volume everyday adult cat staple.",
       "variants": [
-        {
-          "id": "standard",
-          "name": "Standard Pack",
-          "price": 0,
-          "isEnquiry": true,
-          "default": true
-        }
-      ],
-      "features": [
-        "Low-sodium formula specifically designed to lower risk of kidney disease",
-        "Fortified with taurine, vitamin C, and omega fatty acids",
-        "Pricing: Enquire for Price • Available in seafood, tuna, and salmon flavours",
-        "High palatability for adult cats and growing kittens"
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "7-kg", "name": "7 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
       ]
     },
+    "me_o_seafood_adult_cat_dry_food": {
+      "id": "me_o_seafood_adult_cat_dry_food",
+      "name": "Me-O Seafood Adult Cat Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Me-O",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797360582/meo_seafood_adult_cat_dry_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Adult cats preferring mixed seafood.",
+      "variants": [
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "7-kg", "name": "7 kg", "price": 0, "isEnquiry": true },
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "me_o_mackerel_salmon_gourmet_adult_dry_food": {
+      "id": "me_o_mackerel_salmon_gourmet_adult_dry_food",
+      "name": "Me-O Mackerel / Salmon / Gourmet Adult Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Me-O",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797360941/meo_mackerel_salmon_gourmet_adult_dry_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Adult cats preferring mackerel, salmon, or gourmet blends.",
+      "variants": [
+        { "id": "1.1-kg", "name": "1.1 kg", "price": 0, "isEnquiry": true },
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "3-kg", "name": "3 kg", "price": 0, "isEnquiry": true },
+        { "id": "7-kg", "name": "7 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "me_o_persian_adult_hairball_control_dry_food": {
+      "id": "me_o_persian_adult_hairball_control_dry_food",
+      "name": "Me-O Persian Adult Hairball Control Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Me-O",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797360690/meo_persian_adult_hairball_control.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Long-haired and Persian adult cats.",
+      "variants": [
+        { "id": "1.1-kg", "name": "1.1 kg", "price": 0, "isEnquiry": true },
+        { "id": "1.2-kg", "name": "1.2 kg", "price": 0, "isEnquiry": true },
+        { "id": "2.8-kg", "name": "2.8 kg", "price": 0, "isEnquiry": true },
+        { "id": "6.8-kg", "name": "6.8 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "me_o_ocean_fish_kitten_dry_cat_food": {
+      "id": "me_o_ocean_fish_kitten_dry_cat_food",
+      "name": "Me-O Ocean Fish Kitten Dry Cat Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Me-O",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797361062/meo_ocean_fish_kitten_dry_cat_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Everyday kitten growth (1–12 months).",
+      "variants": [
+        { "id": "1.1-kg", "name": "1.1 kg", "price": 0, "isEnquiry": true },
+        { "id": "2.8-kg", "name": "2.8 kg", "price": 0, "isEnquiry": true },
+        { "id": "6.8-kg", "name": "6.8 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "me_o_persian_kitten_dry_cat_food": {
+      "id": "me_o_persian_kitten_dry_cat_food",
+      "name": "Me-O Persian Kitten Dry Cat Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Me-O",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797361549/meo_persian_kitten_dry_cat_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Long-haired and Persian kittens (1–12 months).",
+      "variants": [
+        { "id": "1.1-kg", "name": "1.1 kg", "price": 0, "isEnquiry": true },
+        { "id": "6.8-kg", "name": "6.8 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "me_o_a_pro_iq_formula_adult_cat_dry_food": {
+      "id": "me_o_a_pro_iq_formula_adult_cat_dry_food",
+      "name": "Me-O A-Pro I.Q. Formula Adult Cat Dry Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "cats",
+      "categoryName": "Cat Food",
+      "filterCategory": "cat-food",
+      "subcategory": "Me-O",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797362688/meo_a_pro_iq_formula_adult_cat_dry_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Budget bulk buyers, shelters, and multi-cat feeders.",
+      "variants": [
+        { "id": "20-kg", "name": "20 kg", "price": 0, "isEnquiry": true }
+      ]
+    },
+
 
     // ==========================================
     // DOG ACCESSORIES
@@ -5570,9 +6240,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Collars & Leashes",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797341978/dog_collar_belt_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797341978/dog_collar_belt_product_display.webp"
       ],
       "desc": "Durable, adjustable nylon and padded leather dog collar belt with heavy-duty metal buckle and D-ring for safe walking and ID tag attachment.",
       "variant": "Standard",
@@ -5602,9 +6272,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Collars & Leashes",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797341909/dog_leash_belt_rectangular.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797341909/dog_leash_belt_rectangular.webp"
       ],
       "desc": "High-tensile dog walking leash belt equipped with a 360-degree swivel clip and comfortable foam-padded handle for secure daily walks.",
       "variant": "Standard",
@@ -5634,9 +6304,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Collars & Leashes",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342019/dog_body_belt_harness_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342019/dog_body_belt_harness_product_display.webp"
       ],
       "desc": "Ergonomic no-pull dog body belt harness engineered to distribute pulling pressure evenly across chest and shoulders, preventing tracheal strain.",
       "variant": "Standard",
@@ -5666,9 +6336,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Collars & Leashes",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797341990/dog_chain_belt_rectangular.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797341990/dog_chain_belt_rectangular.webp"
       ],
       "desc": "Chrome-plated high-tensile steel dog chain belt and tie-out cable designed for outdoor tethering and robust control.",
       "variant": "Standard",
@@ -5698,9 +6368,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Collars & Leashes",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342140/dog_choke_chain_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342140/dog_choke_chain_product_display.webp"
       ],
       "desc": "Professional training slip choke chain with polished rounded steel links that glide effortlessly for obedience training and behavioural correction.",
       "variant": "Standard",
@@ -5732,9 +6402,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Treats & Chews",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342086/dog_biscuits_rectangular.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342086/dog_biscuits_rectangular.webp"
       ],
       "desc": "Crunchy bone-shaped oven-baked dog biscuits packed with natural calcium, real poultry flavors, and dietary fiber for reward training and tartar control.",
       "variant": "Standard Pack",
@@ -5764,9 +6434,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Treats & Chews",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342188/dog_bone_chew_bone_rectangular.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342188/dog_bone_chew_bone_rectangular.webp"
       ],
       "desc": "Long-lasting natural pressed rawhide and calcium chew bone designed to satisfy your dog's instinctive chewing urges while promoting healthy gums.",
       "variant": "Standard",
@@ -5798,9 +6468,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Grooming & Hygiene",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342238/dog_shampoo_himalaya_royal_king_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342238/dog_shampoo_himalaya_royal_king_product_display.webp"
       ],
       "desc": "Veterinary herbal and conditioning dog shampoo featuring Himalaya Erina-EP / Royal King formulas for anti-tick, anti-flea, conditioning, and odor control.",
       "variant": "Standard Bottle",
@@ -5830,9 +6500,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Grooming & Hygiene",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342223/dog_comb_rectangular.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342223/dog_comb_rectangular.webp"
       ],
       "desc": "Stainless steel dual-spaced dematting and flea dog comb with rounded smooth teeth to glide gently through undercoats without scratching sensitive skin.",
       "variant": "Standard",
@@ -5862,9 +6532,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Grooming & Hygiene",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342416/dog_soap_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342416/dog_soap_product_display.webp"
       ],
       "desc": "Medicated and herbal antibacterial dog bathing soap bar formulated with neem, aloe vera, and insect-repelling botanicals for complete coat hygiene.",
       "variant": "Standard Bar",
@@ -5888,7 +6558,7 @@
     // --- Dog Cages (1 ft to 6 ft) ---
     "dog_cages_1ft_to_6ft": {
       "id": "dog_cages_1ft_to_6ft",
-      "name": "Dog Cages – 1 ft to 6 ft",
+      "name": "Dog Cage",
       "price": 0,
       "isEnquiry": true,
       "priceDisplay": "Enquire for Price",
@@ -5896,19 +6566,47 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Habitats & Cages",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
-      "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
-      ],
-      "desc": "Heavy-duty powder-coated iron dog crates and kennel cages available in a comprehensive range from 1 ft to 6 ft with removable leak-proof waste trays.",
-      "variant": "1 ft to 6 ft Size Range",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342419/dog_cages_1ft_to_6ft_rectangular.webp",
+      "gallery": [],
+      "desc": "Heavy-duty powder-coated iron dog crates and kennel cages available in 6 sizes (1 ft to 6 ft) with removable leak-proof waste trays.",
+      "dimensions": "1 ft to 6 ft",
       "variants": [
         {
-          "id": "standard",
-          "name": "1 ft to 6 ft Range",
+          "id": "1-ft",
+          "name": "1 ft",
           "price": 0,
-          "isEnquiry": true,
-          "default": true
+          "isEnquiry": true
+        },
+        {
+          "id": "2-ft",
+          "name": "2 ft",
+          "price": 0,
+          "isEnquiry": true
+        },
+        {
+          "id": "3-ft",
+          "name": "3 ft",
+          "price": 0,
+          "isEnquiry": true
+        },
+        {
+          "id": "4-ft",
+          "name": "4 ft",
+          "price": 0,
+          "isEnquiry": true
+        },
+        {
+          "id": "5-ft",
+          "name": "5 ft",
+          "price": 0,
+          "isEnquiry": true
+        },
+        {
+          "id": "6-ft",
+          "name": "6 ft",
+          "price": 0,
+          "isEnquiry": true
         }
       ],
       "features": [
@@ -5930,9 +6628,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Bedding & Comfort",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342550/dog_bed_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342419/dog_cages_1ft_to_6ft_rectangular.webp"
       ],
       "desc": "Ultra-soft orthopedic cushioned dog bed with raised bolster rim for neck support, anti-skid bottom, and washable fleece lining for cozy sleep.",
       "variant": "Standard",
@@ -5964,9 +6662,9 @@
       "categoryName": "Dog Accessories",
       "filterCategory": "dog-accessories",
       "subcategory": "Toys & Play",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342502/dog_toys_rectangular.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342550/dog_bed_product_display.webp"
       ],
       "desc": "Assorted interactive dog toys including heavy-duty braided rope tugs, durable squeaky rubber balls, and treat-dispensing chew puzzles.",
       "variant": "Standard",
@@ -6001,9 +6699,9 @@
       "categoryName": "Cat Accessories",
       "filterCategory": "cat-accessories",
       "subcategory": "Toys & Play",
-      "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342895/cat_toys_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342895/cat_toys_product_display.webp"
       ],
       "desc": "Engaging interactive cat toys including catnip-filled plush mice, teaser feather wands, rattle jingle balls, and laser pointers for energetic indoor stalking.",
       "variant": "Standard",
@@ -6035,9 +6733,9 @@
       "categoryName": "Cat Accessories",
       "filterCategory": "cat-accessories",
       "subcategory": "Habitats & Cages",
-      "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342884/cat_cage_2ft_rectangular.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797342884/cat_cage_2ft_rectangular.webp"
       ],
       "desc": "Spacious 2 ft coated metal cat enclosure cage featuring secure latch door, interior rest shelf, and slide-out bottom tray for safe indoor resting and recovery.",
       "dimensions": "2 ft",
@@ -6110,9 +6808,9 @@
       "categoryName": "Hamsters & Small Pets Accessories",
       "filterCategory": "small-pets-accessories",
       "subcategory": "Habitats & Cages",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363923/hamster_cage_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363923/hamster_cage_product_display.webp"
       ],
       "desc": "Multi-tier hamster habitat cage equipped with exercise wheel, cozy sleeping house, feeding dish, water bottle, and tunnel exploration tubes.",
       "variant": "Standard",
@@ -6144,9 +6842,9 @@
       "categoryName": "Hamsters & Small Pets Accessories",
       "filterCategory": "small-pets-accessories",
       "subcategory": "Bedding & Hygiene",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363936/hamster_bedding.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797363936/hamster_bedding.webp"
       ],
       "desc": "Dust-extracted natural wood shavings and ultra-absorbent paper bedding that supports instinctive burrowing and superior odor control.",
       "variant": "Standard Pack",
@@ -6178,9 +6876,9 @@
       "categoryName": "Hamsters & Small Pets Accessories",
       "filterCategory": "small-pets-accessories",
       "subcategory": "Feeding & Hydration",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364019/hamster_feeding_bottle_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364019/hamster_feeding_bottle_product_display.webp"
       ],
       "desc": "Drip-free clear plastic water bottle with stainless steel twin-ball drinking nozzle and snap-on cage wire mounting clip.",
       "variant": "Standard",
@@ -6212,9 +6910,9 @@
       "categoryName": "Hamsters & Small Pets Accessories",
       "filterCategory": "small-pets-accessories",
       "subcategory": "Toys & Exercise",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364037/hamster_wheel_running_wheel.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364037/hamster_wheel_running_wheel.webp"
       ],
       "desc": "Ultra-silent ball-bearing exercise running wheel with solid running track to protect delicate paws and provide vital nocturnal cardio.",
       "variant": "Standard",
@@ -6246,9 +6944,9 @@
       "categoryName": "Hamsters & Small Pets Accessories",
       "filterCategory": "small-pets-accessories",
       "subcategory": "Grooming & Hygiene",
-      "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80",
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364109/hamster_bathing_sand_product_display.webp",
       "gallery": [
-        "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80"
+        "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364109/hamster_bathing_sand_product_display.webp"
       ],
       "desc": "Sterilized 100% natural volcanic dust-free bathing sand that removes excess coat oils and keeps small pet fur fresh, fluffy, and clean without water.",
       "variant": "Standard Pack",
@@ -6266,6 +6964,122 @@
         "Absorbs excess sebum and moisture to keep fur silky soft and odor-free",
         "Pricing: Enquire for Price • WhatsApp confirmation",
         "Essential hygienic spa activity for dwarf hamsters, syrians, and gerbils"
+      ]
+    },
+
+    // ==========================================
+    // HAMSTERS & SMALL PETS FOOD
+    // ==========================================
+    // --- Small Pets Food & Hay ---
+    "petslife_hamster_premium_food": {
+      "id": "petslife_hamster_premium_food",
+      "name": "Petslife Hamster Premium Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "small-pets",
+      "categoryName": "Hamsters & Small Pets",
+      "filterCategory": "small-pets-food",
+      "subcategory": "Small Pets Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364296/petslife_hamster_premium_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Everyday budget pellet buyers.",
+      "variants": [
+        { "id": "150-g", "name": "150 g", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "taiyo_pluss_discovery_hamster_food": {
+      "id": "taiyo_pluss_discovery_hamster_food",
+      "name": "Taiyo Pluss Discovery Hamster Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "small-pets",
+      "categoryName": "Hamsters & Small Pets",
+      "filterCategory": "small-pets-food",
+      "subcategory": "Small Pets Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364311/taiyo_pluss_discovery_hamster_food.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Entry-level seed-mix buyers.",
+      "variants": [
+        { "id": "150-g", "name": "150 g", "price": 0, "isEnquiry": true },
+        { "id": "450-g", "name": "450 g", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "vitapol_economic_karmeo_hamster_food": {
+      "id": "vitapol_economic_karmeo_hamster_food",
+      "name": "Vitapol Economic / Karmeo Hamster Food",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "small-pets",
+      "categoryName": "Hamsters & Small Pets",
+      "filterCategory": "small-pets-food",
+      "subcategory": "Small Pets Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364399/vitapol_karmeo_hamster_food_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Mid-range foraging mix buyers.",
+      "variants": [
+        { "id": "400-g", "name": "400 g", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "versele_laga_nature_hamster": {
+      "id": "versele_laga_nature_hamster",
+      "name": "Versele-Laga Nature Hamster",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "small-pets",
+      "categoryName": "Hamsters & Small Pets",
+      "filterCategory": "small-pets-food",
+      "subcategory": "Small Pets Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364419/versele_laga_nature_hamster.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Super-premium nutrition seekers.",
+      "variants": [
+        { "id": "400-g", "name": "400 g", "price": 0, "isEnquiry": true },
+        { "id": "700-g", "name": "700 g", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "versele_laga_complete_crispy_muesli": {
+      "id": "versele_laga_complete_crispy_muesli",
+      "name": "Versele-Laga Complete / Crispy Muesli",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "small-pets",
+      "categoryName": "Hamsters & Small Pets",
+      "filterCategory": "small-pets-food",
+      "subcategory": "Small Pets Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364419/versele_laga_nature_hamster.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: Anti-selective feeding & multi-pet breeders.",
+      "variants": [
+        { "id": "400-g", "name": "400 g", "price": 0, "isEnquiry": true },
+        { "id": "500-g", "name": "500 g", "price": 0, "isEnquiry": true }
+      ]
+    },
+    "jimmy_pet_products_timothy_hay": {
+      "id": "jimmy_pet_products_timothy_hay",
+      "name": "Jimmy Pet Products Timothy Hay",
+      "price": 0,
+      "isEnquiry": true,
+      "priceDisplay": "Enquire for Price",
+      "category": "small-pets",
+      "categoryName": "Hamsters & Small Pets",
+      "filterCategory": "small-pets-food",
+      "subcategory": "Small Pets Food",
+      "requiresSizeSelection": true,
+      "image": "https://res.cloudinary.com/vwvbtkfe/image/upload/v1797364526/versele_laga_complete_crispy_muesli_product_display.webp",
+      "gallery": [],
+      "desc": "Buyer Segment: High-fibre dental & digestive add-on.",
+      "variants": [
+        { "id": "200-g", "name": "200 g", "price": 0, "isEnquiry": true }
       ]
     }
   };

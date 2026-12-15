@@ -987,7 +987,7 @@ if (typeof window !== "undefined") {
   window.closeCart = closeCart;
   window.updateCartQty = updateCartQty;
   window.removeFromCart = removeFromCart;
-  window.getCart = function() { return cart; };
+  window.getCart = function () { return cart; };
 }
 
 // -----------------------------------------------------------------------------
@@ -1161,7 +1161,7 @@ function initHeroVideo() {
       if (promise !== undefined && typeof promise.then === "function") {
         promise.then(() => {
           isPlaying = true;
-        }).catch(() => {});
+        }).catch(() => { });
       }
     }
   };
@@ -1230,31 +1230,31 @@ function initGoogleReviewsSlider() {
   const reviews = Array.isArray(window.GOOGLE_REVIEWS_CATALOG) && window.GOOGLE_REVIEWS_CATALOG.length > 0
     ? window.GOOGLE_REVIEWS_CATALOG
     : [
-        {
-          id: "g-rev-1",
-          author: "Pooja Hegde",
-          avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=80",
-          rating: 5,
-          date: "a month ago",
-          text: "Had a wonderful experience! The team was helpful and made finding the right companion so much easier. Great guidance and a lovely experience overall."
-        },
-        {
-          id: "g-rev-2",
-          author: "Arjun Sundaram",
-          avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80",
-          rating: 5,
-          date: "2 months ago",
-          text: "A great place for pet lovers. Appreciated the care, helpful guidance and variety of pet essentials available."
-        },
-        {
-          id: "g-rev-3",
-          author: "Sneha Pillai",
-          avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80",
-          rating: 5,
-          date: "3 months ago",
-          text: "Really happy with the experience. The team was friendly and helped us understand the right care and nutrition for our companion."
-        }
-      ];
+      {
+        id: "g-rev-1",
+        author: "Apurva Anand Mittal",
+        avatar: "https://lh3.googleusercontent.com/a-/ALV-UjVCY1eLKfU4rSnq1wLG-BxSyG8X_3o3xvlIDeHW8DChY7o8WES9IA=w72-h72-p-rp-mo-br100",
+        rating: 5,
+        date: "6 month ago",
+        text: "“We had a very good experience at this fish aquarium shop. It is a very big and well-maintained shop with a huge variety of fish, aquariums, and all aquarium-related items available in one place. The owner and staff are very helpful, polite, and guide customers properly according to their needs. The quality of the fish and aquariums is excellent, and everything is kept very clean and organized. I bought my own aquarium from this shop and I am very happy with the quality and service. The aquarium looks beautiful and the fish are healthy and active. You can also find many varieties of pets there, and all of them are healthy, well cared for, and very good quality. Highly recommended for anyone looking for a good aquarium shop with great quality products and friendly service.”"
+      },
+      {
+        id: "g-rev-2",
+        author: "Yeshwanth Gowda",
+        avatar: "https://lh3.googleusercontent.com/a-/ALV-UjVWdkFwC3p-papFoe5vke-D4aHZPYbzgvrH-ExgBisIXIKPR0xZfw=w72-h72-p-rp-mo-br100",
+        rating: 5,
+        date: "a year ago",
+        text: "I had a wonderful experience with this shop. The products were exactly as described—great quality, well-packaged, and delivered on time. What truly stood out was the excellent service from the handling person. They were courteous, attentive, and made sure the entire process was smooth and hassle-free. Overall, a very trustworthy shop with outstanding customer service. Highly recommend"
+      },
+      {
+        id: "g-rev-3",
+        author: "SARVESH K",
+        avatar: "https://lh3.googleusercontent.com/a/ACg8ocLTPeE7io0_ZMVL_tEUdvVhNHmOl2aHdth7PWyT4y6r4g3jXg=w72-h72-p-rp-mo-br100",
+        rating: 4,
+        date: "a year ago",
+        text: "Really happy with the experience. The team was friendly and helped us understand the right care and nutrition for our companion."
+      }
+    ];
 
   const total = reviews.length;
   let currentIndex = 0;
